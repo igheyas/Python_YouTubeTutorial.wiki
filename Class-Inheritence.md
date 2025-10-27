@@ -77,3 +77,8 @@ print(emp_1().fullname())
 Verified:
 
 <img width="1038" height="564" alt="image" src="https://github.com/user-attachments/assets/01b48739-32aa-4a18-aee9-ff8dae20547c" />
+ see if you do not give parenthesis after fullname method like this  print(emp_1.fullname()), you will see the following since it is a method, not an attribute:
+<img width="1520" height="588" alt="image" src="https://github.com/user-attachments/assets/a98aabd7-e715-4e84-8f87-81d256c740e9" />
+
+One common mistake, I see when creating a method is forgetting self argument for the instance--let's see below what's happened if we create a method like this: def fullname(): [here we did not write self inside the parenthesis
+<img width="1466" height="832" alt="image" src="https://github.com/user-attachments/assets/2ca2495a-319d-4e2a-9b39-edd85aa91493" />
