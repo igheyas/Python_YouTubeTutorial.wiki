@@ -82,3 +82,7 @@ Verified:
 
 One common mistake, I see when creating a method is forgetting self argument for the instance--let's see below what's happened if we create a method like this: def fullname(): [here we did not write self inside the parenthesis
 <img width="1466" height="832" alt="image" src="https://github.com/user-attachments/assets/2ca2495a-319d-4e2a-9b39-edd85aa91493" />
+It might be confusing when we call methods like:
+print(em_2.fullname())---because here is no self but self is automatically passed, that's why we put self when define method in the class.
+Also if you want to call by class. method()--then inside the method--you have to put the instance name: Employer.fullname(emp_2). See the example below:
+<img width="1226" height="604" alt="image" src="https://github.com/user-attachments/assets/23116d6e-85b4-4ecf-b709-f9f5fe139687" />
