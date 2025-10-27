@@ -31,4 +31,49 @@ Instance variable contains data that is unique to each variable.
 
 Now if I print both instances or objects
 <img width="870" height="382" alt="image" src="https://github.com/user-attachments/assets/65c32748-6bf1-4aca-b2c2-5afe178749e1" />
+We can see two different objects has been created since both have different id. Now we can assign attribute values (like first name and surname) to two both instances separately and manually:
+<img width="792" height="490" alt="image" src="https://github.com/user-attachments/assets/61d0506c-767c-43c1-95c1-76f63537dbd9" />
 
+Verified:
+
+<img width="650" height="442" alt="image" src="https://github.com/user-attachments/assets/6dc02147-4131-4468-944f-9a2e1b8030a8" />
+
+If we add manually instance value like above we do not get much benefit of using class. To setup this things automatically initially  we use init method.
+Now inside our class, I will create this special init method:
+<img width="494" height="152" alt="image" src="https://github.com/user-attachments/assets/f9f5849e-b937-4a68-8141-6657eaf6f227" />
+You can consider init method as initialiser or constructor. init method use instance as argument
+By convention we call the instance 'Self'. After self we need to specify what other arguments it needs to access
+<img width="856" height="182" alt="image" src="https://github.com/user-attachments/assets/a556bce0-01a4-43a4-b853-b55d8d9d1847" />
+
+We have put first name, last name and pay. Email can be created by first and last name-- so it has not been included. 
+<img width="960" height="246" alt="image" src="https://github.com/user-attachments/assets/31dc7c52-cd71-4769-8b7a-85205f97daa2" />
+We first give parameter values in parenthesis after self.
+Then write
+self.first (first is the parameter name)= first (parameter value or arguments)
+self.firstname=first (so parameter name and argument can be different, but we sometimes keep the same for the ease of understanding.)
+
+So now when we create the instance, we will put in parentheis--the arguments (i.e., the parameter values of the instance) leaving off self:
+Now we can just put the values of parameters to create the instance like the following (order must be the same):
+<img width="768" height="128" alt="image" src="https://github.com/user-attachments/assets/5d22c163-5724-4635-b204-0963ff499d5c" />
+So when we create instance like above the init method will automatically assign the parameter values for the instance. 
+So names, email, pay etc. all are attributes of our class 'Employee'. Now let's assume we want to give some sort of ability for the instance to perform actions.
+No we want to add some methods to our class.  Now let's say we want to show the ability to display the full name of our employee. We can do this manually outside the class. 
+
+We can do this outside the class, like the following:
+print({},{})--we put two empty curly brackets for two arguments for the first and last name as a placeholder then dot format(emp_1.first, emp_1.last}
+<img width="772" height="74" alt="image" src="https://github.com/user-attachments/assets/1f0e489a-1f77-4571-a3af-95cb8cc88fad" />
+
+Verified:
+
+Initialise class like the following:
+<img width="690" height="234" alt="image" src="https://github.com/user-attachments/assets/1aedfdc8-e2d1-44c7-a52c-4f147cc1aa98" />
+
+Now we will create a method called 'fullnmame' inside the class that will show the full name of the employee. Method will take only argument 'self' that way all values in init method will be passed to it
+then we will put like previous: {}.{},format(self.first,self.last)--here we have replaced instance name (e.g., emp_1, emp_2) by self
+<img width="1394" height="354" alt="image" src="https://github.com/user-attachments/assets/2584196b-6338-4389-bc0b-34282a5909c0" />
+Now to print the first and last names of employee1
+print(emp_1().fullname())
+
+Verified:
+
+<img width="1038" height="564" alt="image" src="https://github.com/user-attachments/assets/01b48739-32aa-4a18-aee9-ff8dae20547c" />
