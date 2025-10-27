@@ -86,3 +86,8 @@ It might be confusing when we call methods like:
 print(em_2.fullname())---because here is no self but self is automatically passed, that's why we put self when define method in the class.
 Also if you want to call by class. method()--then inside the method--you have to put the instance name: Employer.fullname(emp_2). See the example below:
 <img width="1226" height="604" alt="image" src="https://github.com/user-attachments/assets/23116d6e-85b4-4ecf-b709-f9f5fe139687" />
+So the following two things do the exact same thing:
+<img width="496" height="150" alt="image" src="https://github.com/user-attachments/assets/b45b2396-ca17-4735-ba6a-ffe734e3c72f" />
+
+https://www.youtube.com/watch?v=BJ-VvGyQxho
+Python Class Variables
