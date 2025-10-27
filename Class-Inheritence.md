@@ -27,3 +27,8 @@ then emp_1 and emp_2 will be two instances of the class Employee.
 
 Verified:
 <img width="704" height="318" alt="image" src="https://github.com/user-attachments/assets/51d05895-7bb2-4fda-b53e-6e4afc1bae9c" />
+Instance variable contains data that is unique to each variable.
+
+Now if I print both instances or objects
+<img width="870" height="382" alt="image" src="https://github.com/user-attachments/assets/65c32748-6bf1-4aca-b2c2-5afe178749e1" />
+
