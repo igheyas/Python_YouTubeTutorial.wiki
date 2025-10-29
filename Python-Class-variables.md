@@ -18,3 +18,14 @@ raise_amount=1.04
 <img width="1210" height="928" alt="image" src="https://github.com/user-attachments/assets/8f7eba56-9b86-4624-a854-1c0d3ad3d27e" />
 Now in all methods of the class we need to replace 1.04 by 'raise_amoubt' as following:
 <img width="1336" height="1056" alt="image" src="https://github.com/user-attachments/assets/6b924011-8c74-4e76-a479-22417dd1b075" />
+
+If I run the code, we get name error:
+<img width="1804" height="1210" alt="image" src="https://github.com/user-attachments/assets/fb2009d3-3c5a-4269-96af-be5a5dccef7f" />
+This is because when in the methods we replace 1.04 by raise_amount is a problem, we have to either write Employee.raise_amount (i.e., get the class variable through class) or we can access through instance by self.raise_amount. So inside the class, all those methods use 1.04, we have to replace it either by Employee.raise_amount or by self.raise_amount like the followings: 
+
+# Option 1: Through class:
+
+<img width="1128" height="804" alt="image" src="https://github.com/user-attachments/assets/a15b711c-ba5c-485f-949d-58ba916d9b95" />
+
+Option 2: Through Instance:
+<img width="1218" height="804" alt="image" src="https://github.com/user-attachments/assets/05bbb555-2b07-4695-9278-6db16d2c8dbe" />
