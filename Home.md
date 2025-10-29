@@ -1,1 +1,1 @@
-Welcome to the Python_YouTubeTutorial wiki!
+[class inheritence-basics](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Class-Inheritence)
