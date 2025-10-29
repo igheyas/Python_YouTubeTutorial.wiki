@@ -29,3 +29,18 @@ This is because when in the methods we replace 1.04 by raise_amount is a problem
 
 Option 2: Through Instance:
 <img width="1218" height="804" alt="image" src="https://github.com/user-attachments/assets/05bbb555-2b07-4695-9278-6db16d2c8dbe" />
+
+<img width="1320" height="990" alt="image" src="https://github.com/user-attachments/assets/25e5e9fd-b58d-4bab-916e-cd9a441ee9c8" />
+
+From the last three print statement, we can see that we can access class variable both from class and from instances.
+<img width="2032" height="1170" alt="image" src="https://github.com/user-attachments/assets/2961ed18-3aa5-4dde-8837-445c07c64bda" />
+
+See above, through __dict__--we can see what is inside the class and each instance. You can see amount_raise is inside class.
+
+<img width="1546" height="1096" alt="image" src="https://github.com/user-attachments/assets/fa3e1b56-1892-4546-a52b-df00b0be3275" />
+
+Now you can see how we can easily change raise_amount from class.
+
+<img width="1582" height="1108" alt="image" src="https://github.com/user-attachments/assets/769a25d7-c758-4202-a431-a43968c0ff26" />
+
+Now see what would happen if we just change raise amount from an instance, then only that instance's raise_amount would change.
