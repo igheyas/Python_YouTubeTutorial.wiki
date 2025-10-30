@@ -50,4 +50,6 @@ Now you can type: !pip list to see what is installed and their version as below:
 <img width="1442" height="960" alt="image" src="https://github.com/user-attachments/assets/ce7c12de-fb9e-47c2-8721-42c07b20b440" />
 
 
+This tutorial also shows how to automatically save the colab notebook to github.
 
+# Tutorial 2 source: https://www.youtube.com/watch?v=kY14KfZQ1TI&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1&index=1
