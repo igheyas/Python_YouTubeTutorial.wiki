@@ -44,3 +44,18 @@ Now you can see how we can easily change raise_amount from class.
 <img width="1582" height="1108" alt="image" src="https://github.com/user-attachments/assets/769a25d7-c758-4202-a431-a43968c0ff26" />
 
 Now see what would happen if we just change raise amount from an instance, then only that instance's raise_amount would change.
+<img width="2034" height="990" alt="image" src="https://github.com/user-attachments/assets/4f7973e3-f231-4a00-90d9-0dcbc18cbdb3" />
+
+Now see once you access class variable raise_amount through an instance, under that instance you can then see raise_amount value of that instance.
+emp_2.raise_amount--increases the emp_3's raise_amount, not the classes raise_amount.
+Now let's suppose we want estimate the total number of employees. We can do that by declaring a class variable "num_of_emps" and setting it to zero and every time when an instace is created, its value is incremented by 1. Since init method is run when an istace is created, we will place the following in init method:
+Employee.num_of_emps +=1
+<img width="1854" height="982" alt="image" src="https://github.com/user-attachments/assets/14225bf5-aace-4b8b-a822-6e27eb52ed77" />
+<img width="1380" height="1056" alt="image" src="https://github.com/user-attachments/assets/b6473dbc-f81e-4f5c-a62c-a0655d0a52ac" />
+
+now if we print(Employee.num_of_emp)--we can see 2 since it has two instances.
+<img width="1652" height="1050" alt="image" src="https://github.com/user-attachments/assets/feeac85e-2632-4d88-8f94-d0fdedf97180" />
+If we prints num_of_emps before creating emp_1 and emp_2 instances, I'll see 0.
+Now hopefully you understand now better class variables and instance variables.
+like class variables, there are class methos which may be static methods and also class methods. we'll look at the differences in the next video.
+Source of the next video: https://www.youtube.com/watch?v=BJ-VvGyQxho
