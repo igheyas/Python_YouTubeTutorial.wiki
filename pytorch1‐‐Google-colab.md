@@ -1,4 +1,5 @@
-Tutorial Source
+Tutorial Source: https://www.youtube.com/watch?v=kY14KfZQ1TI&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1
+
 Earlier days Tensorflow was used fpr deep learning--nowadays a day everyone is using Pytorch.
 First we will setup Google Colab jupyter notebook in cloud.
 🅰️ Option 1: Use Google Colab in your browser (no installation, cloud-based)
@@ -44,5 +45,9 @@ Now even in free version, we can accelerate the speed somehow.
 
 To do that from above click to Runtime> change runtime type> then you can choose GPU and others
 # To create a new cell below the current one, Type Alt + Enter
+
+Now you can type: !pip list to see what is installed and their version as below:
+<img width="1442" height="960" alt="image" src="https://github.com/user-attachments/assets/ce7c12de-fb9e-47c2-8721-42c07b20b440" />
+
 
 
