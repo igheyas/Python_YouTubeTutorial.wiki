@@ -9,4 +9,6 @@ Here is how we reshape my_torch
 
 If we tried to reshape it by 2 by 6---we would get error here--because my_tensor cannot be reshaped like that.
 We can also reshape a tensor when we do not know its shape--then we have to use -1
-<img width="1188" height="466" alt="image" src="https://github.com/user-attachments/assets/5781678d-b488-4798-979c-26b6af62415b" />
+<img width="1138" height="416" alt="image" src="https://github.com/user-attachments/assets/3c82ce15-e21e-40a9-ae34-07ab1d840219" />
+We can also do the same thing in the negative direction
+<img width="1166" height="636" alt="image" src="https://github.com/user-attachments/assets/8a6cd6d5-4f3f-413e-870d-57cd9d2b7b7a" />
