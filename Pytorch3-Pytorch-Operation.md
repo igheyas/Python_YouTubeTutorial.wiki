@@ -26,3 +26,14 @@ Well let's take a look:
 so when you make a change in the rensor using reshape and view that's reflected on the tensor.
 
 Now let's talk about slices real quick:
+<img width="1004" height="384" alt="image" src="https://github.com/user-attachments/assets/0177d3cb-754e-440b-85d9-15337b93e7bc" />
+<img width="596" height="346" alt="image" src="https://github.com/user-attachments/assets/aed2c6b3-299a-4510-b81e-d8eeccd26f8f" />
+
+Below we get a column but in row format:
+<img width="664" height="492" alt="image" src="https://github.com/user-attachments/assets/493555ed-b57f-4809-a152-4fd33680851e" />
+
+To get a column in column format, we need to do the following:
+<img width="566" height="306" alt="image" src="https://github.com/user-attachments/assets/a6632990-8de4-4f15-abc6-da0720100d53" />
+
+Now the above preserves the structure of it:
+
