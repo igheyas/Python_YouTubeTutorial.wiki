@@ -35,4 +35,12 @@ we will write self.fc1--here fc1 means fully connected layers then after '=' sig
 In my case
 <img width="2008" height="790" alt="image" src="https://github.com/user-attachments/assets/b40fc403-b987-4ac3-85e7-e0beb3cd3920" />
 
-Now that we have created NN structure, we need to create a function to move the data forward through the network.
+Now that we have created NN structure, we need to create a function to move the data forward through the network. Now we will create a forward function for moving the data forward through the network.
+we will write def forward(self,x): here self will be always there, x is the input. now x will be modified in each layer:
+x=F.relu(self.fc1(x)) ---we created self.fc1 class where we gave x input. Then the output will be go through relu which is the part of F. Now we have to do the same for each layer. 
+x=F.relu(self.fc2(x)) --for first hidden layer
+Then we will say return the value x.
+
+<img width="1288" height="616" alt="image" src="https://github.com/user-attachments/assets/d9d993ee-db72-491b-a820-5c35d9fa7eeb" />
+
+
