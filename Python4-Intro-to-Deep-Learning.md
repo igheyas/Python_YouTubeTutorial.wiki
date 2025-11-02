@@ -43,4 +43,17 @@ Then we will say return the value x.
 
 <img width="1288" height="616" alt="image" src="https://github.com/user-attachments/assets/d9d993ee-db72-491b-a820-5c35d9fa7eeb" />
 
+Now neural network does all sorts of randomisation. So we need create  manually picking up randomisation seed for replicability:
+torch.manual.seed(41)
+
+Now we will create an instance of class Model--see above we have created model class. We will give the instance name also model:
+<img width="738" height="300" alt="image" src="https://github.com/user-attachments/assets/a99a9107-ff95-4107-9525-ad65df198bb3" />
+now the tutorial made a mistake: it should be torch.manual_seed(41) not torch.manual.seed(41)
+Also init function, first line should be: super().__init__  to instantiate the module:
+<img width="890" height="610" alt="image" src="https://github.com/user-attachments/assets/4f511979-290c-4528-973d-3ee61ef75e62" />
+The tutorial did another mistake, it misspelled linear.
+So my final coding looks like the following:
+<img width="1466" height="706" alt="image" src="https://github.com/user-attachments/assets/6a1ac07d-9446-4c4a-9995-df3bbe8c027a" />
+
+
 
