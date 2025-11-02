@@ -21,3 +21,18 @@ see the screenshot below, there are four features:
 We will also have hidden layer (we will call Hidden Layer H1). Then we will have hidden layer h2. finally we will have output layer that will tell us our three classes of output.
 
 <img width="1898" height="1362" alt="image" src="https://github.com/user-attachments/assets/cabe7549-8db8-42e2-8812-790a24f74cdc" />
+
+Remember we have following three classes.
+<img width="1676" height="220" alt="image" src="https://github.com/user-attachments/assets/eae49893-5af6-4f68-82a1-af92eb974fd7" />
+
+Now let's start building the class with init method (which has two underscores betfore and after). It's first argument will be self, then it will have a number of features--we will call in_features and we will assign its value 4 since we have four features. we have hidden layer 1 'h1' with inputs say 8 and hidden layer h2 with neurons say 9 and  output layer--we will call out_features with three classes. 
+
+<img width="1532" height="274" alt="image" src="https://github.com/user-attachments/assets/59b5209b-cadb-4b50-b03f-8c4078daee1c" />
+Now let's start building layers:
+we will write self.fc1--here fc1 means fully connected layers then after '=' sign we will write nn.linear (since linear model and then in the parenthesis we need to write input layer and output layer--we have to do this for each layer.
+<img width="916" height="484" alt="image" src="https://github.com/user-attachments/assets/46e1ff98-5e59-4ac6-a1ab-24e16cb2a793" />
+
+In my case
+<img width="2008" height="790" alt="image" src="https://github.com/user-attachments/assets/b40fc403-b987-4ac3-85e7-e0beb3cd3920" />
+
+Now that we have created NN structure, we need to create a function to move the data forward through the network.
