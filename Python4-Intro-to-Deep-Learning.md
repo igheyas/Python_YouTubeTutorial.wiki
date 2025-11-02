@@ -16,4 +16,7 @@ https://archive.ics.uci.edu/dataset/53/iris
 see the screenshot below, there are four features:
 <img width="1898" height="1262" alt="image" src="https://github.com/user-attachments/assets/fc915a6a-2675-4c74-b7e8-4921cde2513c" />
 
+<img width="1898" height="1362" alt="image" src="https://github.com/user-attachments/assets/cabe7549-8db8-42e2-8812-790a24f74cdc" />
+
+
 We will also have hidden layer (we will call Hidden Layer H1). Then we will have hidden layer h2. finally we will have output layer that will tell us our three classes of output.
