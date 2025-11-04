@@ -33,3 +33,14 @@ import matplotlib.pyplot as plt
 %matplotlib inline
 
 ```
+<img width="724" height="130" alt="image" src="https://github.com/user-attachments/assets/6f1b8f50-f8dc-428f-898c-979f2ec93c43" />
+
+Then we will specify an url from which data will be extracted the data will be stored in a pandas dataframe where we will pass the url. 
+So type the iris dataset in google and the first link:
+<img width="1390" height="642" alt="image" src="https://github.com/user-attachments/assets/d3ef16b7-6059-423e-bc0b-114aa7150eb6" />
+
+There are various ways to extract data--we will use iris dataset. 
+Type iris dataset in google--go down and choose the following:
+<img width="1866" height="326" alt="image" src="https://github.com/user-attachments/assets/d2ac83e0-f0b0-458c-bf5e-883f852ee36b" />
+
+
