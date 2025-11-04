@@ -55,5 +55,20 @@ The tutorial did another mistake, it misspelled linear.
 So my final coding looks like the following:
 <img width="1466" height="706" alt="image" src="https://github.com/user-attachments/assets/6a1ac07d-9446-4c4a-9995-df3bbe8c027a" />
 
-
-
+Final code:
+```Python
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+class Model(nn.Module):
+    def __init__(self,in_features=4, h1=8, h2=9,out_features=3):
+        super().__init__()
+        self.fc1 = nn.Linear(in_features,h1)
+        self.fc2 = nn.Linear(h1,h2)
+        self.out = nn.Linear(h2,out_features)
+    def forward(self,x):
+        x = F.relu(self.fc1(x))
+        x = F.relu(self.fc2(x))
+        x = self.out(x)
+        return x
+```
