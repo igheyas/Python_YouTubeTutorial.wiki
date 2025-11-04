@@ -20,4 +20,16 @@ class Model(nn.Module):
   torch.manual_seed(41)
   model = Model()
 ```
+Now let's import matplotlib since we do lot's of plotting
+ and then type:
+import pandas as pd
+import matplotlib.pyplot as plt
+%matplotlib inline
+So we can do plotting in Jupyter notebook
+Then run the following:
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+%matplotlib inline
 
+```
