@@ -71,4 +71,7 @@ class Model(nn.Module):
         x = F.relu(self.fc2(x))
         x = self.out(x)
         return x
+  # prick a manual seed for randomisation
+  torch.manual_seed(41)
+  model = Model()
 ```
