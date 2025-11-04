@@ -43,4 +43,20 @@ There are various ways to extract data--we will use iris dataset.
 Type iris dataset in google--go down and choose the following:
 <img width="1866" height="326" alt="image" src="https://github.com/user-attachments/assets/d2ac83e0-f0b0-458c-bf5e-883f852ee36b" />
 
+I got the attached and then click to 'Raw':
+<img width="2830" height="1548" alt="image" src="https://github.com/user-attachments/assets/96babddf-e114-42ca-9d9f-d453254cb20f" />
+
+After clicking to 'Raw', I got the following:
+<img width="2052" height="1686" alt="image" src="https://github.com/user-attachments/assets/e9be8cd5-26ed-400d-87ee-a242a8bff3f3" />
+
+Copy the url and pass it:
+url='
+<img width="2052" height="1686" alt="image" src="https://github.com/user-attachments/assets/b75b6bb9-2dbf-44b1-922a-7278fe62e6b6" />
+'
+
+```python
+url='https://gist.githubusercontent.com/netj/8836201/raw/6f9306ad21398ea43cba4f7d537619d0e07d5ae3/iris.csv'
+df=pd.read_csv(url)
+```
+
 
