@@ -60,3 +60,4 @@ df=pd.read_csv(url)
 ```
 
 
+3 minutes
