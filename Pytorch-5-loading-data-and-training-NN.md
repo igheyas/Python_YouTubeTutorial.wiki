@@ -1,1 +1,2 @@
 Source: https://www.youtube.com/watch?v=Xp0LtPBcos0&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1&index=6
+In this tutorial, we will load our data and train our neural networks. In the previous tutorial we built out NN.
