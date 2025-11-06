@@ -80,5 +80,15 @@ We could give 0, 1, 2 as well.
 
 <img width="2542" height="1066" alt="image" src="https://github.com/user-attachments/assets/f219c198-849a-47b6-a116-d1d4ba04c323" />
 
+Now we want to train the NN. To do that we have to define (x) features and y (output).
+to define x we need to remove the output column:
+```python
+x=my_df.drop('variety', axis=1)
+y=my_df['variety']
+```
+
+Now x and y are dataframes--we need to convert it to numpy arrays:
+
+Time:6:03
 
 4:26 minutes
