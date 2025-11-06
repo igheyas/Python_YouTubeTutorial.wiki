@@ -76,6 +76,9 @@ my_df['variety']= my_df['variety'].replace('Setosa', 0.0)
 my_df['variety']= my_df['variety'].replace('Versicolor', 1.0)
 my_df['variety']= my_df['variety'].replace('Virginica', 2.0)
 ```
+We could give 0, 1, 2 as well.
+
+<img width="2542" height="1066" alt="image" src="https://github.com/user-attachments/assets/f219c198-849a-47b6-a116-d1d4ba04c323" />
 
 
-3 minutes
+4:26 minutes
