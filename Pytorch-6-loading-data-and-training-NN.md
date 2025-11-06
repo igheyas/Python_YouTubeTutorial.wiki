@@ -89,9 +89,18 @@ y=my_df['variety']
 Why we used axis for that take panda tutorials.
 Now x and y are dataframes--we need to convert it to numpy arrays:
 
+tutorial:
 <img width="1156" height="860" alt="image" src="https://github.com/user-attachments/assets/fe7a22f7-c7ee-46ce-8f87-c739aacc6765" />
 
+Verified
 <img width="650" height="974" alt="image" src="https://github.com/user-attachments/assets/7847a427-7a15-46f9-98eb-12391f0cbf6f" />
 
-Time:6:03
+```python
+# convert dataframe to numpy arrays
+x=x.values
+y=y.values
+x
+
+```
+Time:6:15
 
