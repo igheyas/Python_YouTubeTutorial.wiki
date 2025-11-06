@@ -62,4 +62,8 @@ my_df=pd.read_csv(url)
 
 <img width="1772" height="954" alt="image" src="https://github.com/user-attachments/assets/1e253a22-b05a-4419-bcfc-5fe1af1febb3" />
 
+We can type mydf.head() to see the first 5 data points
+
+<img width="1336" height="504" alt="image" src="https://github.com/user-attachments/assets/f6d15496-a5bf-4f90-8150-e4f7028bec9f" />
+
 3 minutes
