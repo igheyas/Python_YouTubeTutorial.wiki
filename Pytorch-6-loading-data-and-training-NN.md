@@ -56,8 +56,10 @@ url='
 
 ```python
 url='https://gist.githubusercontent.com/netj/8836201/raw/6f9306ad21398ea43cba4f7d537619d0e07d5ae3/iris.csv'
-df=pd.read_csv(url)
+my_df=pd.read_csv(url)
 ```
 
+
+<img width="1772" height="954" alt="image" src="https://github.com/user-attachments/assets/1e253a22-b05a-4419-bcfc-5fe1af1febb3" />
 
 3 minutes
