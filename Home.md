@@ -7,4 +7,5 @@
 [Pytorch 2: Tensors](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch2)
 [Pytorch3: tensor operation](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch3-Pytorch-Operation)
 
-[Pytorch3: Intro to deep learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Python4-Intro-to-Deep-Learning)
+[Pytorch4: Intro to deep learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Python4-Intro-to-Deep-Learning)
+[Pytorch 5](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch5-Intro-to-Deep-Learning)
