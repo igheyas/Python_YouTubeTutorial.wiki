@@ -11,3 +11,5 @@
 [Pytorch4: Intro to deep learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Python4-Intro-to-Deep-Learning)
 
 [Pytorch 5](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch5-Intro-to-Deep-Learning)
+
+[Pytorch6: Loading and training a Basic NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-6-loading-data-and-training-NN)
