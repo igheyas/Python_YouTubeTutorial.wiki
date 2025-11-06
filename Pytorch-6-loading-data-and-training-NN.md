@@ -66,4 +66,16 @@ We can type mydf.head() to see the first 5 data points
 
 <img width="1336" height="504" alt="image" src="https://github.com/user-attachments/assets/f6d15496-a5bf-4f90-8150-e4f7028bec9f" />
 
+or we can type my_df.tail() to view the last 5 data points:
+
+<img width="1262" height="466" alt="image" src="https://github.com/user-attachments/assets/71bac258-4751-440a-bfa2-ab904b294c9e" />
+
+Now in last column 'class variable'--column name: 'variety'--we want to change class names from text to number.
+ ```python
+my_df['variety']= my_df['variety'].replace('Setosa', 0.0)
+my_df['variety']= my_df['variety'].replace('Versicolor', 1.0)
+my_df['variety']= my_df['variety'].replace('Virginica', 2.0)
+```
+
+
 3 minutes
