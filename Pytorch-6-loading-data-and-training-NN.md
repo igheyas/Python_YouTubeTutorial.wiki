@@ -86,9 +86,8 @@ to define x we need to remove the output column:
 x=my_df.drop('variety', axis=1)
 y=my_df['variety']
 ```
-
+Why we used axis for that take panda tutorials.
 Now x and y are dataframes--we need to convert it to numpy arrays:
 
 Time:6:03
 
-4:26 minutes
