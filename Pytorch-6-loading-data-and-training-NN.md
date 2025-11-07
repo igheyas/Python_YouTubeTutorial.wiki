@@ -107,5 +107,10 @@ Now to train NN we need SKlearn and import the following:
 Now to train and test, we have to do the following:
 <img width="1530" height="192" alt="image" src="https://github.com/user-attachments/assets/9f56e35b-4cd4-4f5a-ab48-d5e8b537e9fd" />
 
-we have to give x_train, x_test, y_train, y_test--in the left side. In the right side we have to pass features(x), y (output) and test sample size needs to be mentioned.
+we have to give x_train, x_test, y_train, y_test--in the left side. In the right side we have to pass features(x), y (output) and test sample size needs to be mentioned. In the right side we will use used train_test_split.
+
+```python
+from sklearn.model_selection import train_test_split
+x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.2, random_state=41)
+```
 
