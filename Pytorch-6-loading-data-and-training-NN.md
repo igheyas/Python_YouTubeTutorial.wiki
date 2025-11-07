@@ -129,4 +129,13 @@ The reason we converted  the features x to float tensors since feature values ar
 
 Now we need to set the criteria for our model to measure the error (i.e., how far off our prediction from actual value)
 
-Time:10:14
+<img width="1552" height="250" alt="image" src="https://github.com/user-attachments/assets/30c00fa7-afac-47f5-8c6f-946214310189" />
+
+So we will use cross entropy to measure error. We will also use adam optimizer and will specify learning rate (lr):
+
+```python
+criterion = nn.CrossEntropyLoss()
+optimizer = torch.optim.Adam(model.parameters(), lr=0.01)
+```
+We pass our model, parameters and learning rate to the optimizer. Model parameters are fc1 (layer1), fc2(layer2) and outputs. In every epoch we will pass the parameters to the next epoch for optimisation. 
+Time:13:15
