@@ -113,4 +113,20 @@ we have to give x_train, x_test, y_train, y_test--in the left side. In the right
 from sklearn.model_selection import train_test_split
 x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.2, random_state=41)
 ```
+So here test size will be 20% and training size will be 80%. raindom_state is set 41 so that we always start with the same random set for replicability purpose--it is an optional part. 
+Now let's convert numpy arrays to pytorch tensors;
 
+```python
+x_train = torch.FloatTensor(x_train)
+x_test = torch.FloatTensor(x_test)
+y_train = torch.LongTensor(y_train)
+y_test = torch.LongTensor(y_test)
+
+```
+The reason we converted  the features x to float tensors since feature values are in decimals. We converted the y in long tensors since it is a vector of integers [note: it should be just 0,1,2. 0.0 means 0 1.0 means 1. So we should just set it 0,1,2]
+
+<img width="830" height="334" alt="image" src="https://github.com/user-attachments/assets/bb21340d-0035-4e93-9547-04eb3d1ab194" />
+
+Now we need to set the criteria for our model to measure the error (i.e., how far off our prediction from actual value)
+
+Time:10:14
