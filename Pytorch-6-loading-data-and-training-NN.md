@@ -102,5 +102,10 @@ y=y.values
 x
 
 ```
-Time:6:15
+Now to train NN we need SKlearn and import the following:
+<img width="1286" height="120" alt="image" src="https://github.com/user-attachments/assets/913e9371-a252-4a09-874a-9da414571203" />
+Now to train and test, we have to do the following:
+<img width="1530" height="192" alt="image" src="https://github.com/user-attachments/assets/9f56e35b-4cd4-4f5a-ab48-d5e8b537e9fd" />
+
+we have to give x_train, x_test, y_train, y_test--in the left side. In the right side we have to pass features(x), y (output) and test sample size needs to be mentioned.
 
