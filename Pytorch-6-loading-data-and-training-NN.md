@@ -138,4 +138,25 @@ criterion = nn.CrossEntropyLoss()
 optimizer = torch.optim.Adam(model.parameters(), lr=0.01)
 ```
 We pass our model, parameters and learning rate to the optimizer. Model parameters are fc1 (layer1), fc2(layer2) and outputs. In every epoch we will pass the parameters to the next epoch for optimisation. 
+
+According to tutorial to view model parameters:
+<img width="1332" height="372" alt="image" src="https://github.com/user-attachments/assets/1a2e9121-4f14-4a9d-9180-898b6e3f8d00" />
+Not verified: I see the following:
+<img width="1222" height="470" alt="image" src="https://github.com/user-attachments/assets/e5d04e05-fab7-4b6f-8f54-08b50f6f66b1" />
+
+<img width="1378" height="246" alt="image" src="https://github.com/user-attachments/assets/53adc359-7195-4b5c-9d2e-f740bfe2f66c" />
+
+First we have to define number of epochs:
+epochs=100
+then we want to keep a track of the model's loss history
+So we will create a loss vector which will accumulate loss data over time:
+losses=[]
+"for in range(epochs):"---this means in all epochs within the rage of specified number of epochs
+
+<img width="1302" height="252" alt="image" src="https://github.com/user-attachments/assets/0e914bde-dc77-42c3-8efb-6591f4e7e6c8" />
+
+<img width="772" height="142" alt="image" src="https://github.com/user-attachments/assets/68502543-b645-4f1e-a712-9933bbe57d88" />
+
+<img width="992" height="322" alt="image" src="https://github.com/user-attachments/assets/20ce9d95-e834-4c22-87a4-5a052fac57a5" />
+
 Time:13:15
