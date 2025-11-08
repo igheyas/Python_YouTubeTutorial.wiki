@@ -162,4 +162,23 @@ losses=[]
 <img width="1218" height="814" alt="image" src="https://github.com/user-attachments/assets/c581210f-918a-4d72-ba02-66829ef2b09a" />
 
 
-Time:13:15
+```python
+epochs = 100
+losses = []
+for i in range(epochs):
+#predict class
+    y_pred = model.forward(x_train)
+    loss = criterion(y_pred, y_train)
+# calculate error
+    losses.append(loss.detach().numpy())
+    if i%10 == 0:
+        print(f'Epoch: {i} Loss: {loss}')
+
+
+```
+
+Output:
+<img width="594" height="404" alt="image" src="https://github.com/user-attachments/assets/1d9dab0c-f3da-49ed-b422-b1df13bcbd36" />
+
+so i%10 means when i's value is that it is divisible by 10, those time print (that is every 10 epochs, print)
+Time:18:18
