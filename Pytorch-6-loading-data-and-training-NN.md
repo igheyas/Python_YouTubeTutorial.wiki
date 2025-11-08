@@ -181,4 +181,24 @@ Output:
 <img width="594" height="404" alt="image" src="https://github.com/user-attachments/assets/1d9dab0c-f3da-49ed-b422-b1df13bcbd36" />
 
 so i%10 means when i's value is that it is divisible by 10, those time print (that is every 10 epochs, print)
-Time:18:18
+
+Now we will do some backpropagation to optimise the model
+
+```python
+epochs = 100
+losses = []
+for i in range(epochs):
+    y_pred = model.forward(x_train)
+    loss = criterion(y_pred, y_train)
+    losses.append(loss.detach().numpy())
+    if i%10 == 0:
+        print(f'Epoch: {i} Loss: {loss}')
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+
+```
+
+<img width="992" height="866" alt="image" src="https://github.com/user-attachments/assets/b2ffa808-2a50-45ae-9495-0b7181577edc" />
+
+Time:19:30
