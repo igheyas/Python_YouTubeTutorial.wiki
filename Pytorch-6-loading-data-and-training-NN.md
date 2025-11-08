@@ -159,4 +159,7 @@ losses=[]
 
 <img width="992" height="322" alt="image" src="https://github.com/user-attachments/assets/20ce9d95-e834-4c22-87a4-5a052fac57a5" />
 
+<img width="1218" height="814" alt="image" src="https://github.com/user-attachments/assets/c581210f-918a-4d72-ba02-66829ef2b09a" />
+
+
 Time:13:15
