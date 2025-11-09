@@ -201,4 +201,13 @@ for i in range(epochs):
 
 <img width="992" height="866" alt="image" src="https://github.com/user-attachments/assets/b2ffa808-2a50-45ae-9495-0b7181577edc" />
 
+Now let's make graph of the error history.
+<img width="964" height="230" alt="image" src="https://github.com/user-attachments/assets/9286c933-f558-4a53-976d-34760a58b590" />
+<img width="1266" height="1024" alt="image" src="https://github.com/user-attachments/assets/6d0b52a4-7a7c-4319-8ea3-73640fe71093" />
+
+```python
+plt.plot(range(epochs), losses)
+plt.ylabel('Loss')
+plt.xlabel('Epoch')
+```
 Time:19:30
