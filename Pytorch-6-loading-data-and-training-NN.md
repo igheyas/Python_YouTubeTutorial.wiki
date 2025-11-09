@@ -210,4 +210,3 @@ plt.plot(range(epochs), losses)
 plt.ylabel('Loss')
 plt.xlabel('Epoch')
 ```
-Time:19:30
