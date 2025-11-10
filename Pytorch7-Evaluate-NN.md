@@ -27,3 +27,4 @@ Now we will calculate loss with criterion function where we passed actual and pr
 
 <img width="878" height="308" alt="image" src="https://github.com/user-attachments/assets/edc61457-2029-42c3-a589-c0e032ac5c5c" />
 
+Time: 3.01
