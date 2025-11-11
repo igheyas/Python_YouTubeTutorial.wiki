@@ -52,4 +52,10 @@ since we have classes 0,1, and 2. We can make certain change to show the class i
 Now we can compare actual and predicted values side by side:
 <img width="1192" height="796" alt="image" src="https://github.com/user-attachments/assets/6425e3d9-637d-4c3d-8cc1-3515360e8b75" />
 
+If it is difficult to understand which class is predicted from number, we can do the following:
+<img width="668" height="458" alt="image" src="https://github.com/user-attachments/assets/2992389c-3031-40cd-ad69-67716a5e9487" />
+ Then we can replace y_test with x:
+<img width="1486" height="1044" alt="image" src="https://github.com/user-attachments/assets/e5e83ba2-688c-4d21-9bc6-fe4a6df5dc29" />
+If you use different seed you can get different result.
+
 Time: 8:16
