@@ -15,3 +15,5 @@
 [Pytorch6: Loading and training a Basic NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-6-loading-data-and-training-NN)
 
 [pytorch7: Evaluate NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch7-Evaluate-NN)
+
+[pytorch 8: Evaluate new data on the network](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch8-Evaluate-New-Data-on-the-Network)
