@@ -1,3 +1,4 @@
+Source: https://www.youtube.com/watch?v=cQFdpbDzptI&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1&index=8
 Now we have trained and evaluated NN but we want to know how to predict the class of a new flower with the trained model. 
 let's now first create the new input data pattern:
 
