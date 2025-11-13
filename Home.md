@@ -24,5 +24,7 @@
 
 [Pytorch10: Convolutional NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch10-Convolutional-NN)
 
+[Pytorch11 Image Kernel Overview](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch11-Image-Karnel-Overview)
+
 [Pytorch 12: RGB](https://github.com/igheyas/Python_YouTubeTutorial/wiki/PyTorch-12-Convolutional-Layer-and-RGB-%E2%80%90-Deep-Learning)
 
