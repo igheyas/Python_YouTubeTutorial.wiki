@@ -21,5 +21,8 @@
 
 [Pytorch 9: Save and load model](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch9-Save-and-load-NN)
 
+
 [Pytorch10: Convolutional NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch10-Convolutional-NN)
+
+[Pytorch 12: RGB](https://github.com/igheyas/Python_YouTubeTutorial/wiki/PyTorch-12-Convolutional-Layer-and-RGB-%E2%80%90-Deep-Learning)
 
