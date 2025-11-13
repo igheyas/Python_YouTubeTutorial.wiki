@@ -15,9 +15,11 @@
 [Pytorch6: Loading and training a Basic NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-6-loading-data-and-training-NN)
 
 [pytorch7: Evaluate NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch7-Evaluate-NN)
+[Pytorch11 Image Kernel Overview](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch11-Image-Karnel-Overview)
 
 [pytorch 8: Evaluate new data on the network](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch8-Evaluate-New-Data-on-the-Network)
 
 [Pytorch 9: Save and load model](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch9-Save-and-load-NN)
 
 [Pytorch10: Convolutional NN](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch10-Convolutional-NN)
+
