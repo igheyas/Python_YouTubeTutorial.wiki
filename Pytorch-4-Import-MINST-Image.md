@@ -34,5 +34,87 @@ For machine learning thing, we will also import numpy, pandas, confusion matrix 
 we need pyplot for making plots. To use all these in Google colab we have to include "% matplotlib inline"
 <img width="906" height="434" alt="image" src="https://github.com/user-attachments/assets/1e75cf21-8f1c-4c83-a795-ca03fb15a6b1" />
 
+# Once we import the data, the next step is to transform them.
+The images are two dimensional but we will work with four-dimensional Tensor:1) we need to keep track in number of images, 2) the width of each image, 3) the height of each image, and 4)the colour channels
+<img width="804" height="650" alt="image" src="https://github.com/user-attachments/assets/47c38761-6981-4415-8ec0-727f13fd3034" />
+See above, we imported transforms and that we are going to use here.
+<img width="1562" height="102" alt="image" src="https://github.com/user-attachments/assets/fbdcff26-736a-4cd8-8393-a477443c8dca" />
+
+
+```python
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+from torchvision import datasets, transforms
+from torchvision.utils import make_grid
+import numpy as np
+import pandas as pd
+from sklearn.metrics import confusion_matrix
+import matplotlib.pyplot as plt
+
+tranform=transforms.ToTensor()
+```
+
+Now we need to set training and test data
+
+Now we set training data:
+
+```python
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+from torchvision import datasets, transforms
+from torchvision.utils import make_grid
+import numpy as np
+import pandas as pd
+from sklearn.metrics import confusion_matrix
+import matplotlib.pyplot as plt
+
+tranform=transforms.ToTensor()
+
+train_data=datasets.MNIST()
+```
+
+from torchvision import datasets, transforms--remember here we imported all available datasets. 
+train_data=datasets.MNIST()--Here we mentioned which dataset will be used as training data
+
+Now we want to save the MNIST data as google local data. so we will write root="CNN_data" where we have given a name of folder where the data will be stored. then we will say inside the MNIST bracket: train=TRUE sin e it is a training data. We also include download=True since we want to download the MNIST data inside the cnn_data folder. When we say root='cnn_data' --we just created a folder in google colab. make sure there is a forward slash in root='/cnn_data'
+finally in parenthesis, we say: transform=transform (tranform=transforms.ToTensor()--here we created transfirm object)
+
+Then we will also create test_data where we set train=False since it is not a training data. 
+
+```python
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+from torchvision import datasets, transforms
+from torchvision.utils import make_grid
+import numpy as np
+import pandas as pd
+from sklearn.metrics import confusion_matrix
+import matplotlib.pyplot as plt
+
+tranform=transforms.ToTensor()
+
+train_data=datasets.MNIST(root='/cnn_data',train=True,download=True,transform=tranform)
+test_data=datasets.MNIST(root='/cnn_data',train=False,download=True,transform=tranform)
+```
+To see everything is imported properly:
+<img width="708" height="638" alt="image" src="https://github.com/user-attachments/assets/486f5377-bd7e-4fdf-8399-615bad736301" />
+
+if we type: pwd:
+<img width="536" height="168" alt="image" src="https://github.com/user-attachments/assets/1eccaf92-a159-44a7-b770-75c84337e85e" />
+<img width="610" height="374" alt="image" src="https://github.com/user-attachments/assets/6a0b8d68-5b8e-4c62-bd64-2dda20634e1d" />
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/6bdeec5f-c257-4967-94ec-13fd730323ce" />
+
+Now we can see cnn_data:
+<img width="2172" height="1106" alt="image" src="https://github.com/user-attachments/assets/7333f0fb-6c1e-47b3-8335-8b61e815f952" />
+
+ cd../  is to change directory
+
 
 Time: 4:09
