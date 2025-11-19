@@ -111,13 +111,17 @@ if we type: pwd:
 <img width="536" height="168" alt="image" src="https://github.com/user-attachments/assets/1eccaf92-a159-44a7-b770-75c84337e85e" />
 
 <img width="610" height="374" alt="image" src="https://github.com/user-attachments/assets/6a0b8d68-5b8e-4c62-bd64-2dda20634e1d" />
-If you see there is no CNN_data. This is because it is most likely stored in one step before. 
+If you see there is no CNN_data. This is because it is most likely stored in one step before. so to go one step before we type cd../
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/6bdeec5f-c257-4967-94ec-13fd730323ce" />
 
 Now we can see cnn_data:
 <img width="2172" height="1106" alt="image" src="https://github.com/user-attachments/assets/7333f0fb-6c1e-47b3-8335-8b61e815f952" />
 
  cd../  is to change directory
+<img width="1770" height="776" alt="image" src="https://github.com/user-attachments/assets/92ba9dd6-aee9-42fa-be93-7ceea12f9e12" />
+<img width="1612" height="610" alt="image" src="https://github.com/user-attachments/assets/1227f4ef-5eb3-42ee-b7e0-7df17008822c" />
 
+<img width="1104" height="730" alt="image" src="https://github.com/user-attachments/assets/b7957830-0ac1-4ce0-9c23-3e2a6711c06a" />
+<img width="1762" height="566" alt="image" src="https://github.com/user-attachments/assets/2d869e22-16af-4eb7-ac00-c90b34c7f905" />
 
-Time: 4:09
+Time: 9:46
