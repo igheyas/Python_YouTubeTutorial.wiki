@@ -30,3 +30,5 @@
 
 [Pytorch 14: Import MNIST](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-14-Import-MINST-Image)
 
+[Pytorch 15: Building convolutional and pooling layers](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-15:-Building-convolutional-and-pooling-layers)
+
