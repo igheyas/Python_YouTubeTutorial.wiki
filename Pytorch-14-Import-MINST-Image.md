@@ -109,9 +109,9 @@ To see everything is imported properly:
 
 if we type: pwd:
 <img width="536" height="168" alt="image" src="https://github.com/user-attachments/assets/1eccaf92-a159-44a7-b770-75c84337e85e" />
-If you see there is no CNN_data. This is because it is most likely stored in one step before. 
-<img width="610" height="374" alt="image" src="https://github.com/user-attachments/assets/6a0b8d68-5b8e-4c62-bd64-2dda20634e1d" />
 
+<img width="610" height="374" alt="image" src="https://github.com/user-attachments/assets/6a0b8d68-5b8e-4c62-bd64-2dda20634e1d" />
+If you see there is no CNN_data. This is because it is most likely stored in one step before. 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/6bdeec5f-c257-4967-94ec-13fd730323ce" />
 
 Now we can see cnn_data:
