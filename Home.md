@@ -28,5 +28,5 @@
 
 [Pytorch 12: RGB](https://github.com/igheyas/Python_YouTubeTutorial/wiki/PyTorch-12-Convolutional-Layer-and-RGB-%E2%80%90-Deep-Learning)
 
-[Pytorch 14: Import MNIST](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-4-Import-MINST-Image)
+[Pytorch 14: Import MNIST](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-14-Import-MINST-Image)
 
