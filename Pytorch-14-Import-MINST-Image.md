@@ -106,7 +106,7 @@ test_data=datasets.MNIST(root='/cnn_data',train=False,download=True,transform=tr
 ```
 To see everything is imported properly:
 <img width="708" height="638" alt="image" src="https://github.com/user-attachments/assets/486f5377-bd7e-4fdf-8399-615bad736301" />
-
+If you see there is no CNN_data. This is because it is most likely stored in one step before. 
 if we type: pwd:
 <img width="536" height="168" alt="image" src="https://github.com/user-attachments/assets/1eccaf92-a159-44a7-b770-75c84337e85e" />
 <img width="610" height="374" alt="image" src="https://github.com/user-attachments/assets/6a0b8d68-5b8e-4c62-bd64-2dda20634e1d" />
