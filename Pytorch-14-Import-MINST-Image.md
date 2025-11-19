@@ -124,4 +124,27 @@ Now we can see cnn_data:
 <img width="1104" height="730" alt="image" src="https://github.com/user-attachments/assets/b7957830-0ac1-4ce0-9c23-3e2a6711c06a" />
 <img width="1762" height="566" alt="image" src="https://github.com/user-attachments/assets/2d869e22-16af-4eb7-ac00-c90b34c7f905" />
 
-Time: 9:46
+Now to go to cnn_data folder
+<img width="736" height="216" alt="image" src="https://github.com/user-attachments/assets/451c0b4c-80d2-4d13-81ca-612d2495943a" />
+Then to see files in the directory:
+<img width="854" height="182" alt="image" src="https://github.com/user-attachments/assets/e84ef853-7ecb-4784-8503-bfed7c1715a6" />
+Now we can see MNIST data file
+<img width="616" height="158" alt="image" src="https://github.com/user-attachments/assets/7bfa7349-a4f5-4625-aace-81c65eb336f5" />
+
+Let's go a directory back:
+```python
+cd ../
+```
+<img width="408" height="130" alt="image" src="https://github.com/user-attachments/assets/bb9e50cc-7a85-449d-af08-d6648d536e0a" />
+
+Then type 'ls':
+<img width="1144" height="334" alt="image" src="https://github.com/user-attachments/assets/b8f848cc-2173-4d61-ab27-798ec9d9eb4d" />
+
+We can see a content directory in the list 'content/'. So let's see the content in the content directory:
+<img width="498" height="220" alt="image" src="https://github.com/user-attachments/assets/87be4324-622c-412b-a782-f13fb169fa5a" />
+<img width="564" height="166" alt="image" src="https://github.com/user-attachments/assets/5ada313b-7920-49fb-9110-cb48b68f316e" />
+<img width="1106" height="308" alt="image" src="https://github.com/user-attachments/assets/9eee5f80-241c-4b8b-bb95-1b106a13815c" />
+We don't need all these things--it's just interesting to know--we wanted to know where our data is saved just in case it is required.
+
+
+
