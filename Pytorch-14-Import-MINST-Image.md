@@ -1,3 +1,5 @@
+Source: https://www.youtube.com/watch?v=33ysE1Gt1G4&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1&index=14
+
 In this session we will import our data for CNN.
 Remember we will import MNIST data. So go to Google and type MNIST data
 
