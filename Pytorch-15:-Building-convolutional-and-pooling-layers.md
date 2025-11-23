@@ -97,4 +97,9 @@ This is one batch, one image of size 28-by-28.
 Now let's perform our first convolution:
 <img width="1578" height="900" alt="image" src="https://github.com/user-attachments/assets/57d469fb-931a-4019-b86e-e8433a2f2f86" />
 
-Time: 8:30
+See below:
+<img width="742" height="202" alt="image" src="https://github.com/user-attachments/assets/840432e2-abef-47f8-8d43-df0bfd088121" />
+
+We have torch size of 1 single image, 6 feature maps and 26-by-26 image---it is important to undersand what is going on. The image size was initially 28-by-28. We did not define padding--so unimportant background is removed which reduced the image size.
+
+Time: 10:32
