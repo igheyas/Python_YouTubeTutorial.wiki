@@ -81,5 +81,4 @@ for i, (X_train, y_train) in enumerate(train_data):
 
 <img width="1348" height="990" alt="image" src="https://github.com/user-attachments/assets/06ba4e50-2e6c-40da-bea3-a7e1c7ce28fb" />
 
-Time: 5:42
-
+Time: 6:21
