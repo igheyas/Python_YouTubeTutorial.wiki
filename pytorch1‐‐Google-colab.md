@@ -52,4 +52,21 @@ Now you can type: !pip list to see what is installed and their version as below:
 
 This tutorial also shows how to automatically save the colab notebook to github.
 
+<img width="1256" height="898" alt="image" src="https://github.com/user-attachments/assets/8be20b1f-a7fd-4780-bd04-0ed9df189b82" />
+<img width="1412" height="956" alt="image" src="https://github.com/user-attachments/assets/1cce6f59-1e4f-41e2-8b23-8a7f82977c68" />
+<img width="1458" height="828" alt="image" src="https://github.com/user-attachments/assets/f8bbb44a-93a9-420e-b5f2-9567042b820c" />
+<img width="1550" height="640" alt="image" src="https://github.com/user-attachments/assets/1b015e77-c770-425f-adc4-b685e50abdd3" />
+
+<img width="970" height="540" alt="image" src="https://github.com/user-attachments/assets/76b88b0a-c967-4c52-8892-114f4a44f815" />
+<img width="1392" height="586" alt="image" src="https://github.com/user-attachments/assets/cd2bc293-7755-4464-889e-27a0a1902e79" />
+<img width="978" height="450" alt="image" src="https://github.com/user-attachments/assets/37fca8c5-43f8-45ef-94b8-fcfdd5eb52dd" />
+
+In my case. to get edit--first click to
+
+<img width="1305" height="604" alt="image" src="https://github.com/user-attachments/assets/80e732d2-b5e3-4795-adb3-d63437bc4650" />
+
+Then click
+
+<img width="1486" height="907" alt="image" src="https://github.com/user-attachments/assets/9974c549-ba8c-4897-b3f4-804a690e513e" />
+
 # Tutorial 2 source: https://www.youtube.com/watch?v=kY14KfZQ1TI&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1&index=1
