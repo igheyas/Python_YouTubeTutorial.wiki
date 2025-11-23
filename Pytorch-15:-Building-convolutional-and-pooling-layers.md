@@ -81,4 +81,11 @@ for i, (X_train, y_train) in enumerate(train_data):
 
 <img width="1348" height="990" alt="image" src="https://github.com/user-attachments/assets/06ba4e50-2e6c-40da-bea3-a7e1c7ce28fb" />
 
+<img width="1282" height="932" alt="image" src="https://github.com/user-attachments/assets/0db400a7-4e18-42e3-9888-540d49c968a5" />
+
+You can see the shape of X_Train:
+
+<img width="484" height="174" alt="image" src="https://github.com/user-attachments/assets/c797f22c-326f-43db-9c3f-1785de5564de" />
+
+So this means it is one image of size 28-by-28. So this is a 2D image--we want to convert it to 4D batch
 Time: 6:21
