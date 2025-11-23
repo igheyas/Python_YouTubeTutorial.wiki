@@ -95,4 +95,6 @@ x=X_train.view(1,1,28,28)
 ```
 This is one batch, one image of size 28-by-28.
 Now let's perform our first convolution:
-Time: 7:32
+<img width="1578" height="900" alt="image" src="https://github.com/user-attachments/assets/57d469fb-931a-4019-b86e-e8433a2f2f86" />
+
+Time: 8:30
