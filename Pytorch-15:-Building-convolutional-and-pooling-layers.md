@@ -43,5 +43,43 @@ conv1=nn.Conv2d(1,6,3,1)
 conv2=nn.Conv2d(6,16,3,1)
 ```
 In conv1--input image is 1 (just for this example), Number of feature maps (i.e.,outputs) 6, kernel size is 3-by-3, stride length is 1. In convolutional layer2 (i.e. conv2) --the number of inputs in conv2=the number of outputs in conv1. The remaining parameter values need to be determined via  trial and error process.
-Time: 3:17
+
+code so far:
+
+```python
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+from torchvision import datasets, transforms
+from torchvision.utils import make_grid
+import numpy as np
+import pandas as pd
+from sklearn.metrics import confusion_matrix
+import matplotlib.pyplot as plt
+
+tranform=transforms.ToTensor()
+
+train_data=datasets.MNIST(root='/cnn_data',train=True,download=True,transform=tranform)
+test_data=datasets.MNIST(root='/cnn_data',train=False,download=True,transform=tranform)
+
+```
+```python
+# Grab 1 MNIST record/image
+for i, (X_train, y_train) in enumerate(train_data):
+    break
+
+```
+
+<img width="1634" height="892" alt="image" src="https://github.com/user-attachments/assets/64253385-2e64-4da0-bd89-8643e6c3baf9" />
+<img width="1546" height="912" alt="image" src="https://github.com/user-attachments/assets/9aecec91-62eb-4fad-bc19-20d9a137fc83" />
+<img width="1622" height="980" alt="image" src="https://github.com/user-attachments/assets/06a79646-4da8-4df5-bbce-8bbca30bc964" />
+<img width="1622" height="886" alt="image" src="https://github.com/user-attachments/assets/3b4993fb-3215-413d-94e1-7d710b05d0fd" />
+<img width="1232" height="714" alt="image" src="https://github.com/user-attachments/assets/d27bf657-a9cd-4fe3-b4e0-6b7db5e9aa57" />
+<img width="1506" height="1132" alt="image" src="https://github.com/user-attachments/assets/fa13c273-8a9a-4827-924d-63363e09a504" />
+<img width="1382" height="730" alt="image" src="https://github.com/user-attachments/assets/02a56366-f0f4-4641-992f-1b850ad8f836" />
+
+<img width="1348" height="990" alt="image" src="https://github.com/user-attachments/assets/06ba4e50-2e6c-40da-bea3-a7e1c7ce28fb" />
+
+Time: 5:42
 
