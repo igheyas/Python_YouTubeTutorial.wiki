@@ -100,6 +100,10 @@ Now let's perform our first convolution:
 See below:
 <img width="742" height="202" alt="image" src="https://github.com/user-attachments/assets/840432e2-abef-47f8-8d43-df0bfd088121" />
 
-We have torch size of 1 single image, 6 feature maps and 26-by-26 image---it is important to undersand what is going on. The image size was initially 28-by-28. We did not define padding--so unimportant background is removed which reduced the image size.
+We have torch size of 1 single image, 6 feature maps and 26-by-26 image---it is important to undersand what is going on. The image size was initially 28-by-28. We did not define padding--so unimportant background is removed which reduced the image size. In real world dataset analysis you should set padding since you do not want to loose important information.
+Remember in CNN, there might be convolutional layer followed by pooling layer, then another convolutional layer followed by another pooling layer. Or it might be multiple consecutive convolutional layer followed by a pooling layer. 
 
-Time: 10:32
+<img width="690" height="160" alt="image" src="https://github.com/user-attachments/assets/932dee37-b138-4c4d-b13c-3076c701cae2" />
+
+Here first 2 indicates kernel size 2-by-2 and the the second 2 indicates stride length (pass size).
+Time: 11:47
