@@ -36,5 +36,12 @@ We do not want to shuffle test data--so we set it to FALSE.
 
 Now let's define our convolutional model. In this tutorial we will mainly describe our convolutional and pooling layer and see what is going on.
 
+<img width="1486" height="262" alt="image" src="https://github.com/user-attachments/assets/2fce8366-5e3b-4edf-b344-a5ba29663e2c" />
+
+```python
+conv1=nn.Conv2d(1,6,3,1)
+conv2=nn.Conv2d(6,16,3,1)
+```
+In conv1--input image is 1 (just for this example), Number of feature maps (i.e.,outputs) 6, kernel size is 3-by-3, stride length is 1. In convolutional layer2 (i.e. conv2) --the number of inputs in conv2=the number of outputs in conv1. The remaining parameter values need to be determined via  trial and error process.
 Time: 3:17
 
