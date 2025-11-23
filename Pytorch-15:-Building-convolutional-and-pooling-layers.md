@@ -87,5 +87,12 @@ You can see the shape of X_Train:
 
 <img width="484" height="174" alt="image" src="https://github.com/user-attachments/assets/c797f22c-326f-43db-9c3f-1785de5564de" />
 
-So this means it is one image of size 28-by-28. So this is a 2D image--we want to convert it to 4D batch
-Time: 6:21
+So this means it is one image of size 28-by-28. So this is a 2D image--we want to convert it to 4D batch.
+
+```python
+x=X_train.view(1,1,28,28)
+
+```
+This is one batch, one image of size 28-by-28.
+Now let's perform our first convolution:
+Time: 7:32
