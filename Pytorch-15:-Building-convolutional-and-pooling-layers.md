@@ -118,4 +118,12 @@ Now let's see what we get:
 <img width="732" height="170" alt="image" src="https://github.com/user-attachments/assets/181eafcf-b50f-474e-89bb-396a436b0b34" />
 
 we are using the same x since conv and pulling layers are sequential.
-Time: 14:13
+<img width="726" height="194" alt="image" src="https://github.com/user-attachments/assets/465c180e-e5d9-4e40-8d87-2922f0249b23" />
+
+Since we did not use any padding 13-by-13 image size becomes 11-by-11--since it removes unimportant backgrounds.
+
+<img width="1552" height="242" alt="image" src="https://github.com/user-attachments/assets/c0ed418f-a1e1-4974-80f2-672fb04216c8" />
+
+<img width="894" height="266" alt="image" src="https://github.com/user-attachments/assets/e52c4367-9c47-40c7-ac3f-95dac9fc4b9a" />
+
+Time: 15:15
