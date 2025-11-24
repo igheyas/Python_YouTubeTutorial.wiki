@@ -126,4 +126,7 @@ Since we did not use any padding 13-by-13 image size becomes 11-by-11--since it 
 
 <img width="894" height="266" alt="image" src="https://github.com/user-attachments/assets/e52c4367-9c47-40c7-ac3f-95dac9fc4b9a" />
 
-Time: 15:15
+<img width="1660" height="266" alt="image" src="https://github.com/user-attachments/assets/570ec5fb-b6ca-41fd-8115-32e0cf6a5bde" />
+
+Now we have done everything--we just need to do one thing now. Here we have done convolution and pooling for one image. Now we have to extend it for all images.
+Time: 17:00
