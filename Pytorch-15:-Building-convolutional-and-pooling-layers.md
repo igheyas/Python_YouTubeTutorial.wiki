@@ -112,4 +112,10 @@ Now let's see what we get:
 <img width="906" height="188" alt="image" src="https://github.com/user-attachments/assets/e74a9ba4-0188-4837-bb2e-2024ac0f5558" />
 
 1 for one image, 6 is for the number of kernels, the image size is 13-by-13 since we sent the kernel size 2.
-Time: 12:29
+
+<img width="752" height="198" alt="image" src="https://github.com/user-attachments/assets/c92bce9d-e728-4cca-a1e5-5990e91650ff" />
+
+<img width="732" height="170" alt="image" src="https://github.com/user-attachments/assets/181eafcf-b50f-474e-89bb-396a436b0b34" />
+
+we are using the same x since conv and pulling layers are sequential.
+Time: 14:13
