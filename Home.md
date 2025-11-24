@@ -32,3 +32,5 @@
 
 [Pytorch 15: Building convolutional and pooling layers](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-15:-Building-convolutional-and-pooling-layers)
 
+[Pytorch16: Deep Learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-16-Deep-learning)
+
