@@ -103,7 +103,13 @@ See below:
 We have torch size of 1 single image, 6 feature maps and 26-by-26 image---it is important to undersand what is going on. The image size was initially 28-by-28. We did not define padding--so unimportant background is removed which reduced the image size. In real world dataset analysis you should set padding since you do not want to loose important information.
 Remember in CNN, there might be convolutional layer followed by pooling layer, then another convolutional layer followed by another pooling layer. Or it might be multiple consecutive convolutional layer followed by a pooling layer. 
 
-<img width="690" height="160" alt="image" src="https://github.com/user-attachments/assets/932dee37-b138-4c4d-b13c-3076c701cae2" />
+
+<img width="1174" height="128" alt="image" src="https://github.com/user-attachments/assets/3a16c0b9-f9f0-46c8-9660-ea96277d62cc" />
 
 Here first 2 indicates kernel size 2-by-2 and the the second 2 indicates stride length (pass size).
-Time: 11:47
+
+Now let's see what we get:
+<img width="906" height="188" alt="image" src="https://github.com/user-attachments/assets/e74a9ba4-0188-4837-bb2e-2024ac0f5558" />
+
+1 for one image, 6 is for the number of kernels, the image size is 13-by-13 since we sent the kernel size 2.
+Time: 12:29
