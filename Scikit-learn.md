@@ -1,2 +1,48 @@
 Scikit learn 
 Source: https://www.youtube.com/watch?v=0B5eIE_1vpU
+Scikit learn (Saikit learn) is a machine learning library with amazing ecosystem of plugins. 
+Let's first discuss what we will discuss in this tutorial.
+First we will discuss some high level topic about scikit learn:
+
+<img width="1420" height="944" alt="image" src="https://github.com/user-attachments/assets/fb04e5fe-25c7-49cc-bc1d-f72d83b7d979" />
+
+This is mainly to make you appreciate the machine learning pipeline.
+
+We will also try to explain you why machine learning is still hard in practice.
+
+<img width="1264" height="812" alt="image" src="https://github.com/user-attachments/assets/4cb7a2a1-8fad-4cfd-898c-cb7c7d96edb2" />
+
+After that we will talk about the preprocessing tool. You can use scikit learn to model but the performance of the model mainly depends on how the data is pre-processed. 
+
+Next if you want to judge a model you also need to quantify its quality.
+
+<img width="1442" height="968" alt="image" src="https://github.com/user-attachments/assets/5e3be9c9-08e1-4ea1-9969-85882a5c2142" />
+
+So in this stage we will discuss the metrics scikit learn offers for quality assessment and also how to make custom-made metrics for particular purposes. 
+
+After that we will talk about Meta estimator:
+<img width="1396" height="1026" alt="image" src="https://github.com/user-attachments/assets/4257a29e-5d10-4a6a-902b-a569cd6e3f05" />
+
+The idea is you sometime wants to preprocess your data. 
+
+<img width="1170" height="892" alt="image" src="https://github.com/user-attachments/assets/57ba403a-582f-4d61-82f9-e0bf4eb1ec12" />
+
+In order to explain this we need to discuss meta estimator. 
+
+Then we will discuss the libraries integrate with scikit learn to make the machine learning a little more human. 
+
+<img width="1226" height="880" alt="image" src="https://github.com/user-attachments/assets/4fcafe1b-f3e8-45c8-a8fd-193fe79d0981" />
+
+Human-learn is created by the tutor of this video:
+
+<img width="1198" height="836" alt="image" src="https://github.com/user-attachments/assets/d433689c-a43d-4a58-ace1-5e307e599937" />
+
+<img width="1712" height="954" alt="image" src="https://github.com/user-attachments/assets/8e3ee874-83d3-4c90-89a5-1206c9fb099c" />
+
+Scikit learn is possibly the most used machine learning tool in the world.
+
+<img width="1712" height="954" alt="image" src="https://github.com/user-attachments/assets/c316b569-82fe-45b8-a76d-b5f53d4a4d39" />
+
+
+Time: 3:12
+
