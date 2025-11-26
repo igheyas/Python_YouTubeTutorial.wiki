@@ -123,6 +123,15 @@ Now if I tell the model to predict, it can do so:
 
 <img width="1480" height="786" alt="image" src="https://github.com/user-attachments/assets/e0ce31dd-2427-4412-8370-807715d14716" />
 
+I want to say we can use another model from scikit learn for example linear model:
+<img width="966" height="124" alt="image" src="https://github.com/user-attachments/assets/5537ea44-d549-4432-8ddc-a4cfd02d032e" />
 
-Time: 8:15
+Although these models work pretty differently, the beauty of scikit model is that API is almost same--we have to just change the model name:
+<img width="728" height="116" alt="image" src="https://github.com/user-attachments/assets/f76b79d4-e770-40d5-8e4b-b9b5efd60a13" />
 
+Now I can run all the cells, we will get the prediction although prediction will be different since the model is different:
+
+<img width="1468" height="724" alt="image" src="https://github.com/user-attachments/assets/ce99e132-4862-4956-95da-68e89a141833" />
+
+for all algorithms APIs are same--dot predict, dot fit--which makes scikit learn very nice to use.
+Time: -1:59:00
