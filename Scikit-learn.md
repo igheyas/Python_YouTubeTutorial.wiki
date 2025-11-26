@@ -43,6 +43,31 @@ Scikit learn is possibly the most used machine learning tool in the world.
 
 <img width="1712" height="954" alt="image" src="https://github.com/user-attachments/assets/c316b569-82fe-45b8-a76d-b5f53d4a4d39" />
 
+<img width="1760" height="964" alt="image" src="https://github.com/user-attachments/assets/b29f9156-4801-446d-9874-88c974c6f7da" />
 
-Time: 3:12
+In this tutorial I will explain how to use scikit learn for prediction. 
+
+In this tutorial, we will use 0.23 version of the Scikit learn. 
+If you are in jupyter notebook, you can use the following command to install this particular version of scikit-learn:
+
+<img width="1238" height="626" alt="image" src="https://github.com/user-attachments/assets/23f4e66b-be49-4e27-8ec7-2ede359ccd30" />
+
+You need to see all the videos to understand scikit learn, not only the first few. Also this tutorial series will only give you an overview of Scikit-learn--it is a fast growing tool.
+
+The general flow in scikit learn is:
+
+<img width="1584" height="422" alt="image" src="https://github.com/user-attachments/assets/70079fda-965b-47cd-87a0-9d97b1cb4f1a" />
+
+<img width="1690" height="844" alt="image" src="https://github.com/user-attachments/assets/8e7b0301-79c4-4eb1-bd77-7ed14e9f9e4e" />
+
+We split the datasets into: 1)X=inputs and y=targets.
+In this tutorial we will works with house price prediction
+
+<img width="1612" height="884" alt="image" src="https://github.com/user-attachments/assets/9bf04982-6829-491a-92db-51f6426a4435" />
+
+<img width="1618" height="1010" alt="image" src="https://github.com/user-attachments/assets/e78b727a-7660-4445-a1c8-373ffd51c39a" />
+
+Now we will go back to our notebook
+
+Time: 6:07
 
