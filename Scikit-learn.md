@@ -134,4 +134,18 @@ Now I can run all the cells, we will get the prediction although prediction will
 <img width="1468" height="724" alt="image" src="https://github.com/user-attachments/assets/ce99e132-4862-4956-95da-68e89a141833" />
 
 for all algorithms APIs are same--dot predict, dot fit--which makes scikit learn very nice to use.
-Time: -1:59:00
+
+Now let's go back to the k-nearest model:
+
+<img width="1076" height="406" alt="image" src="https://github.com/user-attachments/assets/4671e057-5bb7-4a6a-9df6-9fcb6f6b02fd" />
+
+We got an array of prediction and an array of original values.
+So we have two values. We will now make a scatter plot: predicted value on X axis and the target value of y-axis:
+
+<img width="1274" height="698" alt="image" src="https://github.com/user-attachments/assets/1e29ae3a-34f4-4f89-9878-d4f4b383382b" />
+
+By seeing this we get an impression how the model is doing:
+
+<img width="1408" height="746" alt="image" src="https://github.com/user-attachments/assets/c0f1ac16-792e-4334-a8e8-ff47706668b7" />
+
+Time: -1:58:08
