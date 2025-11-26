@@ -101,5 +101,28 @@ Model learn from data. I Scikit learn therefore two phases: In phase 1, we creat
 <img width="1808" height="1122" alt="image" src="https://github.com/user-attachments/assets/5f06afbe-8209-4fd1-9036-549448ad17d8" />
 Model needs to go through these two phases for prediction. Now let's see code.
 
+https://jobs.surrey.ac.uk/Vacancy.aspx?ref=055625
+
+We will use K-nearest neighbour model for this:
+<img width="1148" height="158" alt="image" src="https://github.com/user-attachments/assets/740392f2-761e-410b-9c9d-40ee4f8a8668" />
+
+This is found in neighbours sub-modile of Scikit learn. 
+
+Now we will create a variable called 'Mod' which will have model object
+<img width="614" height="134" alt="image" src="https://github.com/user-attachments/assets/b0bb6c99-1610-4692-92ff-26fb5e2d0e79" />
+
+We haven't trained the model with data yet. Now if we tell the model to predict:
+<img width="366" height="80" alt="image" src="https://github.com/user-attachments/assets/0f46971d-a9af-4ee6-b7af-a0a895ec6903" />
+
+Then model will give error:
+<img width="1314" height="396" alt="image" src="https://github.com/user-attachments/assets/3d1f564f-7301-41d3-a50d-e0bc5c850d0f" />
+However, if we ask to model to fit itself with X and Y--we get the following:
+<img width="648" height="244" alt="image" src="https://github.com/user-attachments/assets/7973890b-fa3a-4538-9007-726a06362b28" />
+
+Now if I tell the model to predict, it can do so:
+
+<img width="1480" height="786" alt="image" src="https://github.com/user-attachments/assets/e0ce31dd-2427-4412-8370-807715d14716" />
+
+
 Time: 8:15
 
