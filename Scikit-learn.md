@@ -69,5 +69,23 @@ In this tutorial we will works with house price prediction
 
 Now we will go back to our notebook
 
-Time: 6:07
+<img width="1294" height="744" alt="image" src="https://github.com/user-attachments/assets/3163a884-a275-4a08-8980-c624af78b957" />
+
+I can now see whole lot of datasets in our disposal when we put the above command
+
+<img width="1646" height="702" alt="image" src="https://github.com/user-attachments/assets/311ce20e-2747-4742-9d89-d295f3eb5874" />
+
+We will load boston dataset. If we type load_boston, it will give me a dictionary.
+
+However if we set return_X_Y parameter true, this will give me two arrays out:
+
+<img width="1344" height="812" alt="image" src="https://github.com/user-attachments/assets/892b52e7-8049-4b3a-870d-995f9db988cd" />
+
+One array (2nd array--y) is house prices and the first array contains house properties
+
+We can type "x,y=..."
+
+<img width="682" height="102" alt="image" src="https://github.com/user-attachments/assets/2ef29649-0501-4125-9a7b-2def53ffd8d6" />
+
+Time: 7:15
 
