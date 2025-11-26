@@ -87,5 +87,19 @@ We can type "x,y=..."
 
 <img width="682" height="102" alt="image" src="https://github.com/user-attachments/assets/2ef29649-0501-4125-9a7b-2def53ffd8d6" />
 
-Time: 7:15
+We have our x,y --that we can use inside out scikit learn mode.
+
+<img width="1044" height="574" alt="image" src="https://github.com/user-attachments/assets/9e06f148-665d-4f14-b65e-dd5398fda9aa" />
+
+<img width="2058" height="1076" alt="image" src="https://github.com/user-attachments/assets/39bad3b3-d340-4853-990e-5cb38146ec85" />
+
+Our next step will be develop a model inside scikit learn framework. Conceptually it is important to explain what is model.
+
+<img width="2010" height="1002" alt="image" src="https://github.com/user-attachments/assets/b2f73257-1d37-46b6-9603-fe855134f8da" />
+Model learn from data. I Scikit learn therefore two phases: In phase 1, we create the model and 2nd phase we train the model with data. Model is an object. During learn X,Y values are sent to fit function.
+
+<img width="1808" height="1122" alt="image" src="https://github.com/user-attachments/assets/5f06afbe-8209-4fd1-9036-549448ad17d8" />
+Model needs to go through these two phases for prediction. Now let's see code.
+
+Time: 8:15
 
