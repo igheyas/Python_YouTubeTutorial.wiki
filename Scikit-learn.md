@@ -152,5 +152,13 @@ In the high level this is our machine learning model:
 
 <img width="1910" height="996" alt="image" src="https://github.com/user-attachments/assets/f0e4125c-bcce-43d1-82c1-df978d1072a9" />
 
-But we need to rethink what is a model actually
-Time: -1:55:33
+Still data going to the model and we get a prediction eventually.
+But we need to rethink what is a model actually. Maybe before input (X) going to the model we need to do some preprocessing first. 
+
+We can scale of normalise/scale model features:
+<img width="2038" height="1144" alt="image" src="https://github.com/user-attachments/assets/e2691292-3468-4b9b-8b98-1e57003dd4c9" />
+
+Before we said KNN is model. Maybe now we can expand that idea including data preprocessing into the model as well:
+<img width="1984" height="1170" alt="image" src="https://github.com/user-attachments/assets/81575271-7dff-4d28-9992-a4906fef4d3a" />
+
+Time: -14:54
