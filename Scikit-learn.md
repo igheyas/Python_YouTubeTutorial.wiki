@@ -160,5 +160,13 @@ We can scale of normalise/scale model features:
 
 Before we said KNN is model. Maybe now we can expand that idea including data preprocessing into the model as well:
 <img width="1984" height="1170" alt="image" src="https://github.com/user-attachments/assets/81575271-7dff-4d28-9992-a4906fef4d3a" />
+Everything inside the box is model --if preprocessing improves the performance--we should include it inside the model.
+So the model pipeline includes preprocessing, fit(x,y) and predict(x,y). This is important because this preprocessing step also need to learn from data. This gives us a nice overview. 
 
-Time: -14:54
+Now we will implement this in jupyter notebook.
+To do this, we have to import preprocessing submodule from shlearn and from their we will import standard scaler:
+<img width="1198" height="286" alt="image" src="https://github.com/user-attachments/assets/f8948e75-7b23-400d-b7ac-ffdef150cb75" />
+I will also import pipeline object, this will update preprocessing steps after executing the previous one.
+<img width="1156" height="224" alt="image" src="https://github.com/user-attachments/assets/d158e73a-9c8b-4779-8f92-6ec89b354ba6" />
+
+Time: -16:19
