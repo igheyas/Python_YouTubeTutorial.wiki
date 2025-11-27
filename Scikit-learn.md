@@ -148,4 +148,9 @@ By seeing this we get an impression how the model is doing:
 
 <img width="1408" height="746" alt="image" src="https://github.com/user-attachments/assets/c0f1ac16-792e-4334-a8e8-ff47706668b7" />
 
-Time: -1:58:08
+In the high level this is our machine learning model:
+
+<img width="1910" height="996" alt="image" src="https://github.com/user-attachments/assets/f0e4125c-bcce-43d1-82c1-df978d1072a9" />
+
+But we need to rethink what is a model actually
+Time: -1:55:33
