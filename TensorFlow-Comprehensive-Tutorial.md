@@ -25,4 +25,5 @@ NN is a  layered machine learning algorithm.
 
 <img width="2064" height="1038" alt="image" src="https://github.com/user-attachments/assets/dc3fb7da-df4a-4f40-a481-1e163cde290d" />
  
-Time: 12:00
+Explained what is datasets, features etc are
+Time: 17:03
