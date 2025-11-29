@@ -26,4 +26,18 @@ NN is a  layered machine learning algorithm.
 <img width="2064" height="1038" alt="image" src="https://github.com/user-attachments/assets/dc3fb7da-df4a-4f40-a481-1e163cde290d" />
  
 Explained what is datasets, features etc are
-Time: 17:03
+
+<img width="1726" height="736" alt="image" src="https://github.com/user-attachments/assets/dcf7e9b1-ff85-44b1-9f13-8c1d147afe68" />
+
+<img width="1510" height="1174" alt="image" src="https://github.com/user-attachments/assets/a67912cd-f660-4b3a-8c96-a0b9f7087c8e" />
+
+<img width="1544" height="1052" alt="image" src="https://github.com/user-attachments/assets/93e1ad37-b67a-4f07-bb26-425f4eaab650" />
+
+<img width="1844" height="936" alt="image" src="https://github.com/user-attachments/assets/8b1dcbe9-bc18-4e5b-aa92-22c7cd9d9caf" />
+
+Now we have got some overview of what machine learning is. Now we will talk about what tensorflow is.
+
+<img width="1614" height="986" alt="image" src="https://github.com/user-attachments/assets/5af1b130-646a-4f07-a68f-83c61d09fb4e" />
+
+
+Time: 30:08
