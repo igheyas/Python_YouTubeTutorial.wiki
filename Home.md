@@ -8,7 +8,7 @@
 
 [Tensorflow Tutorial](https://github.com/igheyas/Python_YouTubeTutorial/wiki/TensorFlow-Comprehensive-Tutorial)
 
-[Pyomo]()
+[Pyomo](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pyomo)
 
 [Pytorch--Google Colab](https://github.com/igheyas/Python_YouTubeTutorial/wiki/pytorch1%E2%80%90%E2%80%90Google-colab)
 
