@@ -1,4 +1,4 @@
-[Packages](https://github.com/igheyas/Python_YouTubeTutorial/wiki/packages)
+
 
 [class inheritence-basics](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Class-Inheritence)
 
@@ -7,6 +7,8 @@
 [Scikit Learn](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Scikit-learn)
 
 [Tensorflow Tutorial](https://github.com/igheyas/Python_YouTubeTutorial/wiki/TensorFlow-Comprehensive-Tutorial)
+
+[Pyomo]()
 
 [Pytorch--Google Colab](https://github.com/igheyas/Python_YouTubeTutorial/wiki/pytorch1%E2%80%90%E2%80%90Google-colab)
 
