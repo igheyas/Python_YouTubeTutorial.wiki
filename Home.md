@@ -42,3 +42,4 @@
 
 [Pytorch16: Deep Learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-16-Deep-learning)
 
+[HuggingFace Transformers](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Hugginface-transformers)
