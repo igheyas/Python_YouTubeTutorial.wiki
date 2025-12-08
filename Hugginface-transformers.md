@@ -51,4 +51,9 @@ let's go to the text generation back then:
 
 distilgp2 is the lighter version of the gpt2. We can specify several arguments. Maximum length of the generated text and the number of sentences we want to generate.
 
+The fill-mask pipeline is the pretraining objective of  BERT which is the guess the value of masked word. In this case we ask two most possible values of the masked word based on computational models
+
+<img width="1498" height="788" alt="image" src="https://github.com/user-attachments/assets/71f743cb-df51-4125-a870-25fac3bd80fe" />
+
+We used Named entity recognition (NER) for predicting missing values
 Time: 2:42
