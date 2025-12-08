@@ -41,6 +41,11 @@ Moving onto text generation pipeline:
 
 <img width="1662" height="870" alt="image" src="https://github.com/user-attachments/assets/3321813b-e086-41f1-a765-9192581751e0" />
 
+Another task of transformer is questions and answering. 
+
+<img width="1554" height="844" alt="image" src="https://github.com/user-attachments/assets/0ff906f1-03a7-4559-a852-f9c9c26d5e00" />
+
+
 The output is generated with a bit of randomness every time. You can choose any pre-trained model you want and/or fin-tune for the task:
 
 <img width="1664" height="832" alt="image" src="https://github.com/user-attachments/assets/3de3cd18-2d38-4597-96c8-db0fdb3f779b" />
