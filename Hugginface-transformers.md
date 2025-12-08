@@ -1,1 +1,29 @@
-Source:
+Source: https://www.youtube.com/watch?v=00GKzGyWFEs&list=PLo2EIpI_JMQvWfQndUesu0nPBAtZ9gP1o
+This course is designed to teach you all Hugging face ecosystem.
+
+Here is the table of Content:
+<img width="1768" height="854" alt="image" src="https://github.com/user-attachments/assets/0bf993a8-e0ce-4449-a122-d8f6d7830e3b" />
+<img width="1768" height="1014" alt="image" src="https://github.com/user-attachments/assets/66471ea0-2666-461b-95ca-f80950f1e3d2" />
+
+https://www.youtube.com/watch?v=tiZFewofSLM&list=PLo2EIpI_JMQvWfQndUesu0nPBAtZ9gP1o&index=2
+<img width="1458" height="806" alt="image" src="https://github.com/user-attachments/assets/2162dc53-8ea3-4f15-89ef-73670d0bce38" />
+
+<img width="1926" height="938" alt="image" src="https://github.com/user-attachments/assets/0fd92aec-59e8-4653-86b5-0cf9f6c68fda" />
+
+Pipeline function is the core function in hugging face containing all necessary function from pre-processing to prediction. 
+
+<img width="1694" height="938" alt="image" src="https://github.com/user-attachments/assets/9da0c35e-0513-4576-b813-5093c2ba0b69" />
+
+<img width="1512" height="1108" alt="image" src="https://github.com/user-attachments/assets/f617bb6a-861e-492e-8ab1-f09e4fb9f432" />
+<img width="1592" height="816" alt="image" src="https://github.com/user-attachments/assets/405b2241-0d23-4884-8833-5d96dc2dba29" />
+
+<img width="1206" height="602" alt="image" src="https://github.com/user-attachments/assets/c55731e1-15f3-49f6-968f-993eeb3180d9" />
+
+<img width="1332" height="848" alt="image" src="https://github.com/user-attachments/assets/45be5636-31f6-402e-aeab-851c4bf1c675" />
+
+<img width="1256" height="788" alt="image" src="https://github.com/user-attachments/assets/9d2cb76d-de1c-4c5c-8213-9bf3d2584815" />
+
+<img width="1414" height="1194" alt="image" src="https://github.com/user-attachments/assets/ded22e53-4eaa-41f9-9ca1-f72748ec3349" />
+
+<img width="1420" height="890" alt="image" src="https://github.com/user-attachments/assets/3939061d-f052-4efa-825e-7fb1ca555a37" />
+
