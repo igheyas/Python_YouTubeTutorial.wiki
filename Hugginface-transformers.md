@@ -93,5 +93,6 @@ So is it true or when it is true:
 
 <img width="1584" height="1024" alt="image" src="https://github.com/user-attachments/assets/79e5a313-e3a7-41a5-840e-94ab4bd61366" />
 
+<img width="1792" height="1056" alt="image" src="https://github.com/user-attachments/assets/70568717-40bf-4884-b619-5b7de5045b2b" />
 
-Time: 1:07
+Time: 2:18
