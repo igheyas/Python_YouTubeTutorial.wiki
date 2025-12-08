@@ -41,9 +41,6 @@ Moving onto text generation pipeline:
 
 <img width="1662" height="870" alt="image" src="https://github.com/user-attachments/assets/3321813b-e086-41f1-a765-9192581751e0" />
 
-Another task of transformer is questions and answering. 
-
-<img width="1554" height="844" alt="image" src="https://github.com/user-attachments/assets/0ff906f1-03a7-4559-a852-f9c9c26d5e00" />
 
 
 The output is generated with a bit of randomness every time. You can choose any pre-trained model you want and/or fin-tune for the task:
@@ -66,5 +63,26 @@ Another task the transformer performs is classifying each word of a sentence ins
 
 <img width="1646" height="808" alt="image" src="https://github.com/user-attachments/assets/b463fbce-ad84-4219-b511-86cde42a892e" />
 
+Another task of transformer is questions and answering. 
+
+<img width="1554" height="844" alt="image" src="https://github.com/user-attachments/assets/0ff906f1-03a7-4559-a852-f9c9c26d5e00" />
+Proving the context and question, the model with identify the span of the text in the context containing answer. 
+
+Finally the last task is translation:
+
+<img width="1554" height="808" alt="image" src="https://github.com/user-attachments/assets/2c1cd9ee-2e5c-4295-9225-4a1742b724c4" />
+
+Where we use a French-English model found on the model hub to get English  version of our input text. 
+
+<img width="1328" height="896" alt="image" src="https://github.com/user-attachments/assets/89e92a23-e15b-4e6a-920c-f68274468a70" />
+
+Here is a brief summary of all the task:
+
+<img width="800" height="632" alt="image" src="https://github.com/user-attachments/assets/948b6a7d-15f8-43d1-bcbf-18a4676b44c1" />
+
+
+Source: https://www.youtube.com/watch?v=ftWlj4FBHTg&list=PLo2EIpI_JMQvWfQndUesu0nPBAtZ9gP1o&index=3
+
+<img width="1418" height="504" alt="image" src="https://github.com/user-attachments/assets/7abc5d94-f788-43f2-8de0-7be1b5c862d3" />
 
 Time: 3:46
