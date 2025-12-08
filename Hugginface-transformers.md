@@ -27,3 +27,18 @@ Pipeline function is the core function in hugging face containing all necessary 
 
 <img width="1420" height="890" alt="image" src="https://github.com/user-attachments/assets/3939061d-f052-4efa-825e-7fb1ca555a37" />
 
+<img width="1636" height="774" alt="image" src="https://github.com/user-attachments/assets/1cd839f0-756d-471c-9584-e47cf534ce8e" />
+
+Let's see first example:
+
+<img width="1536" height="650" alt="image" src="https://github.com/user-attachments/assets/705126a9-fb73-4969-9955-193031d8125b" />
+
+You can pass multiple text in the same pipeline as a batch and the output will be individual results:
+
+<img width="1368" height="766" alt="image" src="https://github.com/user-attachments/assets/d851835f-6890-40eb-a0d3-a906f156d28f" />
+
+Moving onto text generation pipeline:
+
+<img width="1662" height="870" alt="image" src="https://github.com/user-attachments/assets/3321813b-e086-41f1-a765-9192581751e0" />
+
+Time: 1:45
