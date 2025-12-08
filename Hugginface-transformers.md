@@ -55,5 +55,11 @@ The fill-mask pipeline is the pretraining objective of  BERT which is the guess 
 
 <img width="1498" height="788" alt="image" src="https://github.com/user-attachments/assets/71f743cb-df51-4125-a870-25fac3bd80fe" />
 
-We used Named entity recognition (NER) for predicting missing values
-Time: 2:42
+
+
+Another task the transformer performs is classifying each word of a sentence instead of the system as a whole. One example of this us the Named entity recognition (NER) which is the task of identifying entities such as persons, organisations or locations in a sentence. Here a model correctly identifies a person 'Sylvan', an organisation (Hugging Face) and a location (Brooklyn).
+
+<img width="1646" height="808" alt="image" src="https://github.com/user-attachments/assets/b463fbce-ad84-4219-b511-86cde42a892e" />
+
+
+Time: 3:46
