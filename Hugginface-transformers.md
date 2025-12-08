@@ -85,4 +85,13 @@ Source: https://www.youtube.com/watch?v=ftWlj4FBHTg&list=PLo2EIpI_JMQvWfQndUesu0
 
 <img width="1418" height="504" alt="image" src="https://github.com/user-attachments/assets/7abc5d94-f788-43f2-8de0-7be1b5c862d3" />
 
-Time: 3:46
+<img width="1930" height="1170" alt="image" src="https://github.com/user-attachments/assets/a980c492-6d45-4aab-8cf5-21bc65db8819" />
+
+So is it true or when it is true:
+
+<img width="1784" height="1030" alt="image" src="https://github.com/user-attachments/assets/f85f8444-f92c-4a69-8ccd-0dee8662f65b" />
+
+<img width="1584" height="1024" alt="image" src="https://github.com/user-attachments/assets/79e5a313-e3a7-41a5-840e-94ab4bd61366" />
+
+
+Time: 1:07
