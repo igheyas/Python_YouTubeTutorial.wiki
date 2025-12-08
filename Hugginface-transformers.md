@@ -41,4 +41,14 @@ Moving onto text generation pipeline:
 
 <img width="1662" height="870" alt="image" src="https://github.com/user-attachments/assets/3321813b-e086-41f1-a765-9192581751e0" />
 
-Time: 1:45
+The output is generated with a bit of randomness every time. You can choose any pre-trained model you want and/or fin-tune for the task:
+
+<img width="1664" height="832" alt="image" src="https://github.com/user-attachments/assets/3de3cd18-2d38-4597-96c8-db0fdb3f779b" />
+
+let's go to the text generation back then:
+
+<img width="1686" height="860" alt="image" src="https://github.com/user-attachments/assets/e48d6562-0bee-408b-b605-58b14c43a465" />
+
+distilgp2 is the lighter version of the gpt2. We can specify several arguments. Maximum length of the generated text and the number of sentences we want to generate.
+
+Time: 2:42
