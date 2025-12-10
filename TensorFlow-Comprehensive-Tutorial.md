@@ -46,4 +46,12 @@ So what can we do with Tensorflow. Well here is a few thing we can do with this:
 
 <img width="1606" height="370" alt="image" src="https://github.com/user-attachments/assets/70c417d6-018d-4e26-958d-0a202c3a78af" />
 
-Time: 32:36
+So with TensorFlow you can no pretty much anything you can imagine with machine learning. Tensoflow has a library tools for very complicated mathematical operations. 
+
+Now let's talk about how Tensorflow actually works:
+
+<img width="1442" height="490" alt="image" src="https://github.com/user-attachments/assets/b02ba13c-e793-4204-a99e-6e5c4c75bf3d" />
+
+So Tensorflow has two main components we need to understand to figure out how maths and operations are actually performed. Now we have something called graphs and sessions. Now how tensoflow works is creating  a graph of partial computation. So what we do when we write a code in Tensorflow we essentially create a graph
+
+Time: 33:34
