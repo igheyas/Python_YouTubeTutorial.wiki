@@ -61,4 +61,13 @@ So you can actually markdown inside this. In google collaboratory user need not 
 
 <img width="962" height="396" alt="image" src="https://github.com/user-attachments/assets/8d4c4d58-fd48-48e8-8fde-f77b30df3980" />
 
-Time: 41:10
+Google Collaboratory has different versions of Tensorflow. So to import tensorflow we need to mention the version of the tensorflow. Sow we have to add the following statement first which is %tensorflow (percent tensorflow) 2.x (x=1,2..). You need to write this statement only when you use Google collaboratory:
+
+<img width="1380" height="280" alt="image" src="https://github.com/user-attachments/assets/ac20d758-55d3-499e-bf58-67fbf093de3e" />
+
+Now when we do that we typically imprt tensorflow as an alias name of tf:
+
+<img width="842" height="102" alt="image" src="https://github.com/user-attachments/assets/dbacfc86-27c8-40d9-9c98-edb631c9e93c" />
+
+
+Time: 41:58
