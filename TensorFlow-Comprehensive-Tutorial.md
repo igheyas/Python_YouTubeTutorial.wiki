@@ -55,4 +55,10 @@ Now let's talk about how Tensorflow actually works:
 So Tensorflow has two main components we need to understand to figure out how maths and operations are actually performed. Now we have something called graphs and sessions. Now how tensoflow works is creating  a graph of partial computation. So what we do when we write a code in Tensorflow we essentially create a graph. We create some variables. Variables are added to the graph. Maybe that variable is the sum or summation of two other variables. What the graph will define now is we have variable1  which is equal to the variable 2 and variable 3. But what we need to understand is that it actually does not evaluate that. It simply states that that is the computation that we've defined. So it's almost like writting down an equation without actually performing any math. We know the value but we haven't evaluate it. The reason it is call graph because different computation maybe related to each other. 
 
 Now what is a session? Session is actually a way to execute part or the entire graph. so when we start a session, what we do is we start executing different aspects of the graph. 
-Time: 35:04
+So we start with the lowest level of the graph where nothing is dependent on others. We make our way through the graph and start doing all of the different  partial computation that we've defined--That way the graph and sessions work.
+Google Collboratory essentially a free jupyter notebook on cloud. So why it says Google Collaboratory notebook because here you can not only code but also write notes. 
+So you can actually markdown inside this. In google collaboratory user need not to install anything. They can just import any module by using say "import numpy":
+
+<img width="962" height="396" alt="image" src="https://github.com/user-attachments/assets/8d4c4d58-fd48-48e8-8fde-f77b30df3980" />
+
+Time: 41:10
