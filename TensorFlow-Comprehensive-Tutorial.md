@@ -14,7 +14,7 @@ Then we will go to recurrent neural networks, going to do things like natural la
 
 Finally ended of with reinforcement learning.
 
-We will use goole Collaboratory--essentially it is a collaborative coding environment--where you can do machine learning for free. You do not need to install any packages. 
+We will use google Collaboratory--essentially it is a collaborative coding environment--where you can do machine learning for free. You do not need to install any packages. 
 
 <img width="1988" height="1176" alt="image" src="https://github.com/user-attachments/assets/4103f41a-3c07-4d0b-8e12-71c97303278b" />
 <img width="2050" height="786" alt="image" src="https://github.com/user-attachments/assets/deaaa893-a559-42d2-9d18-fb81c3ba5387" />
@@ -54,4 +54,5 @@ Now let's talk about how Tensorflow actually works:
 
 So Tensorflow has two main components we need to understand to figure out how maths and operations are actually performed. Now we have something called graphs and sessions. Now how tensoflow works is creating  a graph of partial computation. So what we do when we write a code in Tensorflow we essentially create a graph. We create some variables. Variables are added to the graph. Maybe that variable is the sum or summation of two other variables. What the graph will define now is we have variable1  which is equal to the variable 2 and variable 3. But what we need to understand is that it actually does not evaluate that. It simply states that that is the computation that we've defined. So it's almost like writting down an equation without actually performing any math. We know the value but we haven't evaluate it. The reason it is call graph because different computation maybe related to each other. 
 
-Time: 34:35
+Now what is a session? Session is actually a way to execute part or the entire graph. so when we start a session, what we do is we start executing different aspects of the graph. 
+Time: 35:04
