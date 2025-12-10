@@ -52,6 +52,6 @@ Now let's talk about how Tensorflow actually works:
 
 <img width="1442" height="490" alt="image" src="https://github.com/user-attachments/assets/b02ba13c-e793-4204-a99e-6e5c4c75bf3d" />
 
-So Tensorflow has two main components we need to understand to figure out how maths and operations are actually performed. Now we have something called graphs and sessions. Now how tensoflow works is creating  a graph of partial computation. So what we do when we write a code in Tensorflow we essentially create a graph
+So Tensorflow has two main components we need to understand to figure out how maths and operations are actually performed. Now we have something called graphs and sessions. Now how tensoflow works is creating  a graph of partial computation. So what we do when we write a code in Tensorflow we essentially create a graph. We create some variables. Variables are added to the graph. Maybe that variable is the sum or summation of two other variables. What the graph will define now is we have variable1  which is equal to the variable 2 and variable 3. But what we need to understand is that it actually does not evaluate that. It simply states that that is the computation that we've defined. So it's almost like writting down an equation without actually performing any math. We know the value but we haven't evaluate it. The reason it is call graph because different computation maybe related to each other. 
 
-Time: 33:34
+Time: 34:35
