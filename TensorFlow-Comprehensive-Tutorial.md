@@ -39,5 +39,11 @@ Now we have got some overview of what machine learning is. Now we will talk abou
 
 <img width="1614" height="986" alt="image" src="https://github.com/user-attachments/assets/5af1b130-646a-4f07-a68f-83c61d09fb4e" />
 
+Tensoflow is a opensource machine learning library--it is maintained and supported by Google. With Tensorflow we can create machine learning models, neural networks without having complex mathematical background. 
+We will use Google Collaboratory. 
 
-Time: 30:08
+So what can we do with Tensorflow. Well here is a few thing we can do with this:
+
+<img width="1606" height="370" alt="image" src="https://github.com/user-attachments/assets/70c417d6-018d-4e26-958d-0a202c3a78af" />
+
+Time: 32:36
