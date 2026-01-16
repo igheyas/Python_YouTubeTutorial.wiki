@@ -36,4 +36,13 @@ The above 120 neurons are just sort of arbitrary, we are going to 120 here.
 In second fc2, we took first layer 120 outputs as inputs and put output something like 84. we are just moving down outputs to decrease it. 
 
 Then in fc3 we start with 84 inputs and move down outputs to 10. outputs of three fully connected layers are arbitrary 120,84 and 10--just play around a bit to get something you like.We have made the output of fc3 layer is 10 because we have 10 classes in our dataset here.
+Now we have convolution layers and fully connected layer defined.
+Now we need a forward function. when you are in neural networks you need a forward function to pushing things data forward.
+So we will line up two def. 
+So we will have a forward function and we are passing self and X:
+<img width="700" height="384" alt="image" src="https://github.com/user-attachments/assets/f58032de-e865-46ca-805f-ea0899dcc7dc" />
+ In last video we called X:
+<img width="1256" height="722" alt="image" src="https://github.com/user-attachments/assets/06bb3366-f894-4121-a5d8-300aaa86059f" />
+
+
 Time: 5:02
