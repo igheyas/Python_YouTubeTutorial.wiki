@@ -61,6 +61,9 @@ Rememer in last video--we did the samething right here
 
 <img width="828" height="146" alt="image" src="https://github.com/user-attachments/assets/608e2b1a-e4d6-4a0f-9d27-11781f5e5a4d" />
 
+<img width="854" height="518" alt="image" src="https://github.com/user-attachments/assets/79435463-bfb9-412e-bfdc-9ff015b2970c" />
+So the above was first pass. Then we have second pass. Remember we have two pooling layers here
+<img width="742" height="272" alt="image" src="https://github.com/user-attachments/assets/1217c578-cdc7-4470-b785-97e248193f87" />
 
 
-Time: 6:17
+Time: 7:07
