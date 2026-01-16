@@ -25,4 +25,7 @@ We flatten the inputs and then we have fully connected layer(s) --just like regu
 
 <img width="706" height="140" alt="image" src="https://github.com/user-attachments/assets/45e79cc2-5266-4e97-b8a4-32f6995f6a0c" />
 
+<img width="1186" height="412" alt="image" src="https://github.com/user-attachments/assets/c21f04cd-b78a-4099-91a0-eeea76721620" />
+
+
 Time: 4:08
