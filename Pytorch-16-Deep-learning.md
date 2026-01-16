@@ -27,5 +27,13 @@ We flatten the inputs and then we have fully connected layer(s) --just like regu
 
 <img width="1186" height="412" alt="image" src="https://github.com/user-attachments/assets/c21f04cd-b78a-4099-91a0-eeea76721620" />
 
+So we have our convolution layer and fully connected layer defined. 
 
+The fully connected layers 5 by 5 by 16 is defined previously --I am showing it again:
+<img width="1168" height="144" alt="image" src="https://github.com/user-attachments/assets/6189aa4b-6f11-41d4-a8a4-c9347693da39" />
+<img width="508" height="104" alt="image" src="https://github.com/user-attachments/assets/e25ff59f-6525-4354-abf7-0acbfa5a7275" />
+The above 120 neurons are just sort of arbitrary, we are going to 120 here. 
+In second fc2, we took first layer 120 outputs as inputs and put output something like 84. we are just moving down outputs to decrease it. 
+
+Then in fc3 we start with 84 inputs and move down outputs to 10. outputs of three fully connected layers are arbitrary 120,84 and 10--just play around a bit to get something you like.
 Time: 4:08
