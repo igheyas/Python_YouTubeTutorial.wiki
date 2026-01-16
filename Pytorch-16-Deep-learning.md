@@ -51,5 +51,16 @@ so our following will be:
 so our above will be:
 <img width="534" height="122" alt="image" src="https://github.com/user-attachments/assets/a0249643-5777-4cfb-9270-0c859d1e8969" />
 
+Then we add pooling layer
+<img width="412" height="346" alt="image" src="https://github.com/user-attachments/assets/579b43da-4430-4794-9bbf-6753d487999a" />
+
+To see where we get the following remember the last video
+<img width="460" height="76" alt="image" src="https://github.com/user-attachments/assets/86a4bb1f-937b-4d47-a6ec-33530ca5782b" />
+
+Rememer in last video--we did the samething right here
+
+<img width="828" height="146" alt="image" src="https://github.com/user-attachments/assets/608e2b1a-e4d6-4a0f-9d27-11781f5e5a4d" />
+
+
 
 Time: 6:17
