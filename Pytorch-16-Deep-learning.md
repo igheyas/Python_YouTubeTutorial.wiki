@@ -65,5 +65,23 @@ Rememer in last video--we did the samething right here
 So the above was first pass. Then we have second pass. Remember we have two pooling layers here
 <img width="742" height="272" alt="image" src="https://github.com/user-attachments/assets/1217c578-cdc7-4470-b785-97e248193f87" />
 
+One we do all this things, we need flatten things
+
+<img width="714" height="458" alt="image" src="https://github.com/user-attachments/assets/aeac7d0e-039d-40e0-98c8-d1c544cb0cab" />
+
+<img width="1062" height="516" alt="image" src="https://github.com/user-attachments/assets/52a93449-3887-42c1-b62d-80ae958ac450" />
+
+See above to see where we get 16x5x5: we see above, maybe in another video --we saw in places:
+The first place:
+<img width="476" height="84" alt="image" src="https://github.com/user-attachments/assets/b60ed246-75a5-4399-b5c8-07a7a6b0ce33" />
+
+Second place
+<img width="1156" height="188" alt="image" src="https://github.com/user-attachments/assets/6df7dec1-6e92-4083-b552-085b53c96234" />
+ So we have first pairs of convolution & pooling layers, then we have second pair of convolution & pooling layer and now we need to put the first three layers of fully connected layers:
+So we will define:
+<img width="348" height="118" alt="image" src="https://github.com/user-attachments/assets/d0808880-ca74-45c1-8f71-31b30570f8e5" />
+
+which we defined right here (you will find it previously):
+<img width="548" height="82" alt="image" src="https://github.com/user-attachments/assets/dfd36004-04a5-40e7-a8b7-d8b46fa99902" />
 
 Time: 7:07
