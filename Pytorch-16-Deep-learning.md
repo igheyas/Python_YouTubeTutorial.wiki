@@ -44,5 +44,12 @@ So we will have a forward function and we are passing self and X:
  In last video we called X:
 <img width="1256" height="722" alt="image" src="https://github.com/user-attachments/assets/06bb3366-f894-4121-a5d8-300aaa86059f" />
 
+Remember the following in guy in last video:
+<img width="1024" height="104" alt="image" src="https://github.com/user-attachments/assets/c3166f09-8f0e-402c-82b1-820a99bde0f8" />
+so our following will be:
+<img width="538" height="138" alt="image" src="https://github.com/user-attachments/assets/164bf4e1-2fc5-403a-a74b-26181c38423a" />
+so our above will be:
+<img width="534" height="122" alt="image" src="https://github.com/user-attachments/assets/a0249643-5777-4cfb-9270-0c859d1e8969" />
 
-Time: 5:02
+
+Time: 6:17
