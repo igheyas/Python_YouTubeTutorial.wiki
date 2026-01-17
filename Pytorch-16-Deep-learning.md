@@ -114,4 +114,4 @@ Here we have defined loss function as cross entropy function, we also specified 
 <img width="1204" height="138" alt="image" src="https://github.com/user-attachments/assets/a1c6f0f0-f06f-4b74-8426-d71815adeb6b" />
 
 It says smaller learning rate, longer it will take to train.
-Time: 9:43
+Time: 11:16
