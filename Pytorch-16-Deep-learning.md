@@ -83,5 +83,22 @@ So we will define:
 
 which we defined right here (you will find it previously):
 <img width="548" height="82" alt="image" src="https://github.com/user-attachments/assets/dfd36004-04a5-40e7-a8b7-d8b46fa99902" />
+Now that's first fully connected here. Adding second fully connected layer:
+<img width="446" height="156" alt="image" src="https://github.com/user-attachments/assets/72768421-8e19-401e-910d-b31ee4f0b484" />
+Adding third fully connected layer:
+<img width="456" height="164" alt="image" src="https://github.com/user-attachments/assets/e228fb41-572a-43aa-9f2f-d5ba946526b9" />
 
-Time: 7:07
+We're not doing relu because this is the last layer:
+<img width="378" height="142" alt="image" src="https://github.com/user-attachments/assets/9fb27293-6a32-469e-b4b2-1676c385e141" />
+
+Now we want to return here as:
+<img width="1030" height="286" alt="image" src="https://github.com/user-attachments/assets/7f6268dc-9bed-487b-ad9f-a99f998d2303" />
+# Now we want create an instance of our model and we want to set as
+<img width="630" height="158" alt="image" src="https://github.com/user-attachments/assets/b7bdeed0-a771-4526-a78f-7e65222c7fc7" />
+
+First line is only to produce the same result everytime we run it. You can use 41 or any other number
+See what is our class:
+<img width="522" height="80" alt="image" src="https://github.com/user-attachments/assets/551af2b9-cdc9-42fc-94f8-6888eaea50ea" />
+
+
+Time: 9:43
