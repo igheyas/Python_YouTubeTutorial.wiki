@@ -100,5 +100,18 @@ First line is only to produce the same result everytime we run it. You can use 4
 See what is our class:
 <img width="522" height="80" alt="image" src="https://github.com/user-attachments/assets/551af2b9-cdc9-42fc-94f8-6888eaea50ea" />
 
+Now we just need to run this:
+<img width="1292" height="772" alt="image" src="https://github.com/user-attachments/assets/a1d63091-95ff-4905-aa2f-83f5897088ab" />
 
+If there is no error, you should get something like the following:
+<img width="1182" height="248" alt="image" src="https://github.com/user-attachments/assets/68edd701-fe5a-4ac7-81fd-971fc686d94d" />
+ Now finally to move to the training of the guy here
+
+<img width="984" height="176" alt="image" src="https://github.com/user-attachments/assets/eee4081f-a490-44c7-a5b4-d1d4ca4ac28b" />
+
+Here we have defined loss function as cross entropy function, we also specified optimiser Adam, model parameters and learning rate
+
+<img width="1204" height="138" alt="image" src="https://github.com/user-attachments/assets/a1c6f0f0-f06f-4b74-8426-d71815adeb6b" />
+
+It says smaller learning rate, longer it will take to train.
 Time: 9:43
