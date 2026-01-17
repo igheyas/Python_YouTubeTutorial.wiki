@@ -114,4 +114,11 @@ Here we have defined loss function as cross entropy function, we also specified 
 <img width="1204" height="138" alt="image" src="https://github.com/user-attachments/assets/a1c6f0f0-f06f-4b74-8426-d71815adeb6b" />
 
 It says smaller learning rate, longer it will take to train.
-Time: 11:16
+Now run the code.
+In next video we will see how to train the networks:
+
+# Pytorch 17
+Source:https://www.youtube.com/watch?v=dGLPvNhjs4U&list=PLCC34OHNcOtpcgR9LEYSdi9r7XIbpkpK1&index=17
+
+<img width="1378" height="1236" alt="image" src="https://github.com/user-attachments/assets/f88b5c7c-7007-4135-8948-b6e5dea21100" />
+
