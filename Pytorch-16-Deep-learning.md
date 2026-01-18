@@ -122,3 +122,10 @@ Source:https://www.youtube.com/watch?v=dGLPvNhjs4U&list=PLCC34OHNcOtpcgR9LEYSdi9
 
 <img width="1378" height="1236" alt="image" src="https://github.com/user-attachments/assets/f88b5c7c-7007-4135-8948-b6e5dea21100" />
 
+In this video, we will learn how to train and test a CNN model in pytorch.
+
+In last video we have defined our CNN model:
+<img width="1024" height="712" alt="image" src="https://github.com/user-attachments/assets/6e981db2-b368-4203-b1dc-680f4739eadd" />
+In this video, we will train and test this guy.
+Let's import time to track how much training time is required
+<img width="1090" height="342" alt="image" src="https://github.com/user-attachments/assets/a0ac0cb9-f281-4a39-ad0b-9a02e34d9f4b" />
