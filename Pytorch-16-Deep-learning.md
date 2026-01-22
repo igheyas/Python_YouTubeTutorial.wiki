@@ -129,4 +129,11 @@ In last video we have defined our CNN model:
 In this video, we will train and test this guy.
 Let's import time to track how much training time is required
 <img width="1090" height="342" alt="image" src="https://github.com/user-attachments/assets/a0ac0cb9-f281-4a39-ad0b-9a02e34d9f4b" />
-Time: 1:05
+
+Time is just a basic Python Library:
+<img width="1140" height="308" alt="image" src="https://github.com/user-attachments/assets/ac62985a-e72c-4179-821e-42fb9f15a31e" />
+<img width="908" height="358" alt="image" src="https://github.com/user-attachments/assets/a1bf7607-7d96-4883-873a-c8ee41fade4b" />
+<img width="1140" height="552" alt="image" src="https://github.com/user-attachments/assets/6490eb8a-36d6-4e95-b461-f1d9e3cf6fa2" />
+<img width="892" height="560" alt="image" src="https://github.com/user-attachments/assets/a820b7d9-009c-4bd4-84d5-ef823aea0cbe" />
+
+Time: 3:01
