@@ -135,5 +135,6 @@ Time is just a basic Python Library:
 <img width="908" height="358" alt="image" src="https://github.com/user-attachments/assets/a1bf7607-7d96-4883-873a-c8ee41fade4b" />
 <img width="1140" height="552" alt="image" src="https://github.com/user-attachments/assets/6490eb8a-36d6-4e95-b461-f1d9e3cf6fa2" />
 <img width="892" height="560" alt="image" src="https://github.com/user-attachments/assets/a820b7d9-009c-4bd4-84d5-ef823aea0cbe" />
+<img width="758" height="666" alt="image" src="https://github.com/user-attachments/assets/87093290-8034-4328-a5f5-de91efc2a191" />
 
-Time: 3:01
+Time: 3:58
