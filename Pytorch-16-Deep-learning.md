@@ -136,5 +136,16 @@ Time is just a basic Python Library:
 <img width="1140" height="552" alt="image" src="https://github.com/user-attachments/assets/6490eb8a-36d6-4e95-b461-f1d9e3cf6fa2" />
 <img width="892" height="560" alt="image" src="https://github.com/user-attachments/assets/a820b7d9-009c-4bd4-84d5-ef823aea0cbe" />
 <img width="758" height="666" alt="image" src="https://github.com/user-attachments/assets/87093290-8034-4328-a5f5-de91efc2a191" />
+trn_corr=0
+Here we will see how many correct prediction in training set.
 
-Time: 3:58
+QQQQQQQQQQQQQQQQQQQQQQQQQQQQ
+<img width="1112" height="662" alt="image" src="https://github.com/user-attachments/assets/c8644d2f-12de-4758-b713-ef52fad101e4" />
+<img width="528" height="494" alt="image" src="https://github.com/user-attachments/assets/027358d5-d52d-4813-a094-cd02ee948490" />
+<img width="954" height="568" alt="image" src="https://github.com/user-attachments/assets/b684c403-b9fd-4679-8ea0-ff9bcba6f14b" />
+Here b=batch
+<img width="808" height="164" alt="image" src="https://github.com/user-attachments/assets/575a700b-85bd-4884-b2f1-25338c808ee4" />
+Remember we created our training loader
+<img width="1176" height="204" alt="image" src="https://github.com/user-attachments/assets/01b035c2-085e-4aaa-bf0e-b2c22f9cb51c" />
+
+Time: 5:14
