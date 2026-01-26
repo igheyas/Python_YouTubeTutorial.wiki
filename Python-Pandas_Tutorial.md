@@ -10,5 +10,35 @@ So what is dataframe look like. we can create our own data frame very easily. He
 To see the first five row--we have type: df.head(). In our example you will see three rows since we have only three rows:
 <img width="1204" height="604" alt="image" src="https://github.com/user-attachments/assets/4a40800f-f620-4ba2-a637-f60510511f70" />
 
+I also want to add column name: 
+<img width="1400" height="140" alt="image" src="https://github.com/user-attachments/assets/2f5af005-b816-4277-b9b5-5bd007c4555b" />
 
-Time: 4:58
+<img width="1554" height="1024" alt="image" src="https://github.com/user-attachments/assets/92fb3814-91f1-49e2-9e66-163ee9ac87a0" />
+
+Now already we have a few things we can look at. First of all we have header here.
+
+We can just look at first row:
+<img width="600" height="344" alt="image" src="https://github.com/user-attachments/assets/5311444c-0a6c-41b5-b195-1b8744e8527c" />
+
+We can look first two rows:
+<img width="884" height="448" alt="image" src="https://github.com/user-attachments/assets/65fde264-db7c-48a0-b116-51357e1fedc6" />
+
+I can look at bottom two rows:
+<img width="642" height="386" alt="image" src="https://github.com/user-attachments/assets/6efa8f84-16f7-4a03-967f-a44cc9995fd2" />
+
+If I just want to see header, we can write:
+<img width="846" height="292" alt="image" src="https://github.com/user-attachments/assets/315e27a0-9ca2-433e-b3f4-13c9db52e73d" />
+
+<img width="442" height="502" alt="image" src="https://github.com/user-attachments/assets/c66d633f-0f73-4f1b-a8eb-b166a95eeb6c" />
+
+first column values are called index. We can access those index values also as follows:
+<img width="716" height="256" alt="image" src="https://github.com/user-attachments/assets/312cbb35-df25-44f5-882a-066669e19da6" />
+
+You can also give tolist command to see the index values:
+<img width="760" height="286" alt="image" src="https://github.com/user-attachments/assets/41967b8f-34e1-4ffa-a668-9f7356b8cb61" />
+
+We can also give non-numeric index:
+<img width="1690" height="210" alt="image" src="https://github.com/user-attachments/assets/9023ce9a-7748-4620-8be6-b90f5328e778" />
+
+
+Time: 6:20
