@@ -148,4 +148,22 @@ Here b=batch
 Remember we created our training loader
 <img width="1176" height="204" alt="image" src="https://github.com/user-attachments/assets/01b035c2-085e-4aaa-bf0e-b2c22f9cb51c" />
 
-Time: 5:14
+Now we will create forward function:
+<img width="466" height="134" alt="image" src="https://github.com/user-attachments/assets/a10d8a63-3b25-4498-9e8d-174dc90b7db5" />
+
+See in last video, we created X:
+<img width="1186" height="248" alt="image" src="https://github.com/user-attachments/assets/8ebdafed-b483-41ae-91c7-ea60704805b3" />
+ Then it was lower case x, now it is Upper case X:
+<img width="1196" height="526" alt="image" src="https://github.com/user-attachments/assets/0ad0f18a-f11a-459e-a6fb-a958af0df3e9" />
+
+Remember this guy from the last video:
+<img width="1108" height="126" alt="image" src="https://github.com/user-attachments/assets/961f2ac0-6bce-4ae8-8de5-312fe9b9a703" />
+
+#####
+Now again back to the current coding:
+<img width="878" height="492" alt="image" src="https://github.com/user-attachments/assets/ff1603df-fd96-4f84-a004-f65808fc5f54" />
+
+Remember in the last video, we did the same thing:
+<img width="846" height="162" alt="image" src="https://github.com/user-attachments/assets/78ccdabd-b296-4bcd-a95c-ad763643c479" />
+
+Time: 6:31
