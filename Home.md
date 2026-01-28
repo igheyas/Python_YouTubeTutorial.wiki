@@ -43,5 +43,6 @@
 [Pytorch16: Deep Learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Pytorch-16-Deep-learning)
 
 [Python Pandas: Tutorial](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Python-Pandas_Tutorial)
+[Python Numpy: Tutorial](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Numpy-Tutorial)
 
 [HuggingFace Transformers](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Hugginface-transformers)
