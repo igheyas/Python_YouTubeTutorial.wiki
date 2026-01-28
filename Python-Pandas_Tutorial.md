@@ -41,5 +41,13 @@ We can also give non-numeric index:
 <img width="1690" height="210" alt="image" src="https://github.com/user-attachments/assets/9023ce9a-7748-4620-8be6-b90f5328e778" />
 
 <img width="2110" height="826" alt="image" src="https://github.com/user-attachments/assets/d8944f4c-fb5e-43e9-a8af-46c273230fa4" />
+We can see index as follows:
+
+We can type df.info to see the information about our dataframe:
+<img width="1656" height="668" alt="image" src="https://github.com/user-attachments/assets/7f4a55a0-c69a-4e65-b014-7b14c32508de" />
+
+
+<img width="1158" height="318" alt="image" src="https://github.com/user-attachments/assets/795fa01b-7d2b-4a14-b84f-ca864fdae2fa" />
+<img width="1896" height="728" alt="image" src="https://github.com/user-attachments/assets/529d1af2-640e-4838-954c-2fd94c392e1e" />
 
 Time: 6:20
