@@ -40,5 +40,6 @@ You can also give tolist command to see the index values:
 We can also give non-numeric index:
 <img width="1690" height="210" alt="image" src="https://github.com/user-attachments/assets/9023ce9a-7748-4620-8be6-b90f5328e778" />
 
+<img width="2110" height="826" alt="image" src="https://github.com/user-attachments/assets/d8944f4c-fb5e-43e9-a8af-46c273230fa4" />
 
 Time: 6:20
