@@ -165,5 +165,7 @@ Now again back to the current coding:
 
 Remember in the last video, we did the same thing:
 <img width="846" height="162" alt="image" src="https://github.com/user-attachments/assets/78ccdabd-b296-4bcd-a95c-ad763643c479" />
+<img width="1166" height="630" alt="image" src="https://github.com/user-attachments/assets/9eed2ca2-f3c8-4292-bceb-aec3811fe17f" />
+<img width="950" height="252" alt="image" src="https://github.com/user-attachments/assets/bfa1b1d2-9cd3-4cd3-94a8-724a50557fc9" />
 
-Time: 6:31
+Time: 7:08
