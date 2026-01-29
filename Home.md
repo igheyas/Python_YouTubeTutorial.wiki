@@ -1,3 +1,5 @@
+[Routine Learning](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Routine-Learning)
+
 
 
 [class inheritence-basics](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Class-Inheritence)
