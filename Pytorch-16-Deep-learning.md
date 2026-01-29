@@ -176,4 +176,42 @@ If actual==predicted=1, then sum all those 1s
 <img width="1236" height="576" alt="image" src="https://github.com/user-attachments/assets/f9effcf4-43e8-4254-98bb-7cdda562b5c2" />
 <img width="1224" height="698" alt="image" src="https://github.com/user-attachments/assets/6b8c2462-8791-4d16-8aa0-8b5b473370c0" />
 
-Time: 8:54
+Now let's go with when batch modulated 600 is zero
+
+<img width="1228" height="846" alt="image" src="https://github.com/user-attachments/assets/fecc7f55-d7ac-4a98-94aa-63b36d147af4" />
+
+print sth in the screen just sth to look at:
+<img width="372" height="124" alt="image" src="https://github.com/user-attachments/assets/766bafa9-d35a-4157-8894-15f4d13aac8d" />
+
+i have come from here:
+<img width="306" height="96" alt="image" src="https://github.com/user-attachments/assets/172cb5ca-5b9f-4ebb-83e3-43c7933decca" />
+
+Now again in the continuation of code:
+We want to know in which epoch we are:
+<img width="386" height="180" alt="image" src="https://github.com/user-attachments/assets/82c9e0e3-e20a-4dda-9883-39ca6d923774" />
+
+We also want to know, which batch we are:
+<img width="1112" height="340" alt="image" src="https://github.com/user-attachments/assets/08674ddc-3db7-4af1-9587-0eedad0733b1" />
+
+Remember where we got b:
+continuation of the code:
+<img width="1126" height="320" alt="image" src="https://github.com/user-attachments/assets/49774909-368c-414c-927d-bf167b7b9a54" />
+
+what else we want:
+
+We also want to track loss--so that will be our loss.item()
+<img width="1126" height="584" alt="image" src="https://github.com/user-attachments/assets/2e6094a7-fec0-478c-acc1-a4547221bb00" />
+
+and that should do it:
+<img width="1162" height="438" alt="image" src="https://github.com/user-attachments/assets/293dbcb4-6111-402f-8640-6f89f34007c9" />
+
+Now to append our variable:
+<img width="1024" height="422" alt="image" src="https://github.com/user-attachments/assets/65f0e27e-4773-4ef2-91e8-eeb3f0432407" />
+
+We also want to append:
+<img width="1186" height="566" alt="image" src="https://github.com/user-attachments/assets/42d27186-5d34-411f-90fb-50da79c98ee3" />
+
+So that's why we started these:
+<img width="426" height="176" alt="image" src="https://github.com/user-attachments/assets/27785f8b-31ee-4db6-b997-e162d0fa3ad4" />
+
+Time: 10:51
