@@ -167,5 +167,13 @@ Remember in the last video, we did the same thing:
 <img width="846" height="162" alt="image" src="https://github.com/user-attachments/assets/78ccdabd-b296-4bcd-a95c-ad763643c479" />
 <img width="1166" height="630" alt="image" src="https://github.com/user-attachments/assets/9eed2ca2-f3c8-4292-bceb-aec3811fe17f" />
 <img width="950" height="252" alt="image" src="https://github.com/user-attachments/assets/bfa1b1d2-9cd3-4cd3-94a8-724a50557fc9" />
+<img width="1292" height="622" alt="image" src="https://github.com/user-attachments/assets/117ddc8e-09cc-4b05-a6b4-f941dbc0e653" />
+<img width="1230" height="464" alt="image" src="https://github.com/user-attachments/assets/f2810db1-3996-41ca-bfb9-8bbfacc01674" />
+<img width="1204" height="752" alt="image" src="https://github.com/user-attachments/assets/277f4b3f-5313-4a10-b01d-a9f4c9d4c685" />
 
-Time: 7:08
+If actual==predicted=1, then sum all those 1s
+<img width="1208" height="522" alt="image" src="https://github.com/user-attachments/assets/3bf53fa4-8255-48fa-820a-86ae80856161" />
+<img width="1236" height="576" alt="image" src="https://github.com/user-attachments/assets/f9effcf4-43e8-4254-98bb-7cdda562b5c2" />
+<img width="1224" height="698" alt="image" src="https://github.com/user-attachments/assets/6b8c2462-8791-4d16-8aa0-8b5b473370c0" />
+
+Time: 8:54
