@@ -27,4 +27,23 @@ Now let's create an Numpy array. Here np because we have imported numpy as np
 You can create it lot's of different way. You can create as follows:
 <img width="846" height="140" alt="image" src="https://github.com/user-attachments/assets/c570a5ab-e703-4791-b8c4-2497749d7e51" />
  
-Time: 5:30
+when we run it:
+<img width="882" height="448" alt="image" src="https://github.com/user-attachments/assets/408f0ebf-27b8-4964-b8c2-c7f5b424c5a3" />
+ Numpy array is just a list which is more powerful with lots of mathematical functionality. In the remaining part of video, we will just familiarise ourselves with that.
+
+First of all we can see the shape of our array: It will basically tell us the number of elements in our array.
+<img width="1070" height="792" alt="image" src="https://github.com/user-attachments/assets/3f3c6780-0a0f-4367-8db0-d1cae5516b98" />
+
+If we type:
+
+```python
+print(np1.shape)
+```
+<img width="682" height="574" alt="image" src="https://github.com/user-attachments/assets/3b349702-a68b-40fa-a6b0-496a0281ba7a" />
+<img width="844" height="430" alt="image" src="https://github.com/user-attachments/assets/f2784e08-fd22-44be-a99e-6114641c36ba" />
+<img width="510" height="148" alt="image" src="https://github.com/user-attachments/assets/e675879a-6eeb-4a23-8875-fca488eb7e6a" />
+<img width="502" height="176" alt="image" src="https://github.com/user-attachments/assets/fd46d36c-c6ff-4b21-ad34-8da35464b9c8" />
+<img width="682" height="616" alt="image" src="https://github.com/user-attachments/assets/f26471e4-d540-4442-850e-7cdd94e7ad69" />
+
+We get the same numpy array with 10 items in it.
+Time: 7:06
