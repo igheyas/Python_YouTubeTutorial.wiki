@@ -122,4 +122,11 @@ But csv file is quite big. There are other file types that we can use
 
 <img width="1622" height="1010" alt="image" src="https://github.com/user-attachments/assets/1e3e5015-50bf-4203-8889-21dac342da46" />
 
-Time: 10:32
+We can feather file format which is 12.2 MB for the same exact data:
+<img width="1626" height="956" alt="image" src="https://github.com/user-attachments/assets/9d93f653-d112-415a-8f05-925afbcaead2" />
+
+paraquet format is popular which is only 4.47 MB for the same exact data:
+<img width="1736" height="788" alt="image" src="https://github.com/user-attachments/assets/e11667e7-39e1-445f-bc09-643167787e2f" />
+
+
+Time: 11:05
