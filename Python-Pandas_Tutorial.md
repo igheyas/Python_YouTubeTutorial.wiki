@@ -64,5 +64,16 @@ We can also use '.shape':
 <img width="534" height="174" alt="image" src="https://github.com/user-attachments/assets/9ffc201f-d952-4d23-a3b6-8aae4f4006f5" />
 which gives the shape of our dataframe:
 <img width="1898" height="496" alt="image" src="https://github.com/user-attachments/assets/c53cc2da-e69b-4484-be7d-4799928a55d5" />
+If we change the dataframe, a bit:
+<img width="2142" height="566" alt="image" src="https://github.com/user-attachments/assets/e94c53d6-a6b6-491a-81a2-a27af642e6a6" />
+ It has 4 rows and 3 columns.
+info() shows the memory impact:
+<img width="1066" height="686" alt="image" src="https://github.com/user-attachments/assets/3b9369d5-c219-4467-8997-57405f23eb96" />
 
-Time: 8:00
+'size' shows total number of items:
+<img width="884" height="710" alt="image" src="https://github.com/user-attachments/assets/3d13276c-e6a9-47c1-8aae-e512ec1cc7d0" />
+ Defining dataframe manually like this is one way to do things:
+<img width="1806" height="262" alt="image" src="https://github.com/user-attachments/assets/1aa700c3-ac5e-4740-9211-e3920d2897ed" />
+
+But in real world, we are going to loading dataframe from files
+Time: 8:33
