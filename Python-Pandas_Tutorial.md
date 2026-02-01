@@ -86,5 +86,6 @@ We can load coffee.csv file inside the folder: 'warmup-data' as follows:
 <img width="1444" height="516" alt="image" src="https://github.com/user-attachments/assets/79ce9700-a57a-4544-9feb-c15334136913" />
 
 If we type. coffee.head(), we see the following:
+<img width="1170" height="606" alt="image" src="https://github.com/user-attachments/assets/00623cc2-35e9-4dd0-9bef-4b144f66cdab" />
 
 Time: 9:31
