@@ -51,4 +51,18 @@ We can type df.info to see the information about our dataframe:
 We can type df.describe() to see the information about your data
 <img width="790" height="756" alt="image" src="https://github.com/user-attachments/assets/47c516da-7f68-4c8b-8373-fe2307a0943e" />
 
-Time: 7:17
+'count' will tell us number of items in each column. It might be useful to see data side by side to describe information:
+<img width="842" height="986" alt="image" src="https://github.com/user-attachments/assets/ea24dc5b-c3c1-4f6d-92a6-f870dd913c86" />
+You can also use 'unique' function to fine unique values.
+<img width="786" height="448" alt="image" src="https://github.com/user-attachments/assets/dfb52060-a22c-484b-980f-756a42475b95" />
+It will show the number of unique values in each column.
+Sometimes it is also useful to specify certain column and find the unique values of that column. 
+<img width="624" height="180" alt="image" src="https://github.com/user-attachments/assets/12db23dd-370b-4403-b233-1dc3fd0efad9" />
+<img width="602" height="276" alt="image" src="https://github.com/user-attachments/assets/117d47e8-f407-4d9a-85a0-8e1f1c7942d0" />
+
+We can also use '.shape':
+<img width="534" height="174" alt="image" src="https://github.com/user-attachments/assets/9ffc201f-d952-4d23-a3b6-8aae4f4006f5" />
+which gives the shape of our dataframe:
+<img width="1898" height="496" alt="image" src="https://github.com/user-attachments/assets/c53cc2da-e69b-4484-be7d-4799928a55d5" />
+
+Time: 8:00
