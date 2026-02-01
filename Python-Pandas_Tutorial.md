@@ -76,4 +76,15 @@ info() shows the memory impact:
 <img width="1806" height="262" alt="image" src="https://github.com/user-attachments/assets/1aa700c3-ac5e-4740-9211-e3920d2897ed" />
 
 But in real world, we are going to loading dataframe from files
-Time: 8:33
+
+In this video, we will analyse 'Olympic dataset' using pandas.
+We have two folders: data and warm-up data:
+<img width="1516" height="1184" alt="image" src="https://github.com/user-attachments/assets/c7b9e5cf-325f-405b-a7b8-475e380e1063" />
+coffee.csv file contains the following information:
+<img width="1196" height="948" alt="image" src="https://github.com/user-attachments/assets/c344d1b9-21bf-44dc-85ed-d55f36f030dc" />
+We can load coffee.csv file inside the folder: 'warmup-data' as follows:
+<img width="1444" height="516" alt="image" src="https://github.com/user-attachments/assets/79ce9700-a57a-4544-9feb-c15334136913" />
+
+If we type. coffee.head(), we see the following:
+
+Time: 9:31
