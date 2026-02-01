@@ -108,4 +108,14 @@ but what we can do is click on 'Raw':
 
 <img width="2138" height="446" alt="image" src="https://github.com/user-attachments/assets/b8186900-c3b8-4f5d-8d8b-78bf775bcb91" />
 
+Now in this tutorial we will focus on loaded file from internal download:
+<img width="1326" height="892" alt="image" src="https://github.com/user-attachments/assets/729110fc-1f1a-4a2b-ba7f-6d92ffe76b99" />
+
+csv --is the most popular file format, but it is not always the best file format depending on your use case. One thing of csv is that they are readable. 
+
+<img width="2074" height="962" alt="image" src="https://github.com/user-attachments/assets/1aaa71bf-ba4f-4b27-8d07-8fcf9f0ef166" />
+
+You can look at the big csv file and understand what's going on within it:
+<img width="1402" height="1182" alt="image" src="https://github.com/user-attachments/assets/0aff0d18-7b08-48bb-8998-b15fb0407562" />
+
 Time: 10:01
