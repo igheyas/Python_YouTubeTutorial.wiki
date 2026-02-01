@@ -118,4 +118,8 @@ csv --is the most popular file format, but it is not always the best file format
 You can look at the big csv file and understand what's going on within it:
 <img width="1402" height="1182" alt="image" src="https://github.com/user-attachments/assets/0aff0d18-7b08-48bb-8998-b15fb0407562" />
 
-Time: 10:01
+But csv file is quite big. There are other file types that we can use
+
+<img width="1622" height="1010" alt="image" src="https://github.com/user-attachments/assets/1e3e5015-50bf-4203-8889-21dac342da46" />
+
+Time: 10:32
