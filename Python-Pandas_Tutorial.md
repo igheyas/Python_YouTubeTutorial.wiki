@@ -88,4 +88,24 @@ We can load coffee.csv file inside the folder: 'warmup-data' as follows:
 If we type. coffee.head(), we see the following:
 <img width="1170" height="606" alt="image" src="https://github.com/user-attachments/assets/00623cc2-35e9-4dd0-9bef-4b144f66cdab" />
 
-Time: 9:31
+One thing you can do if you do not download the file locally, you can go to the repository and click to warmup data:
+<img width="1640" height="1040" alt="image" src="https://github.com/user-attachments/assets/10c3a15b-9a19-465e-8ab5-cc2c09313578" />
+
+<img width="1512" height="1058" alt="image" src="https://github.com/user-attachments/assets/93ccb156-dab6-4b60-8838-5f112e012a0b" />
+
+You can click to coffee.csv:
+<img width="1336" height="1098" alt="image" src="https://github.com/user-attachments/assets/0f4f8813-7ade-4b2f-b52e-1e4215d08e2c" />
+
+You can see the sample right there,
+<img width="2058" height="936" alt="image" src="https://github.com/user-attachments/assets/ab884666-146b-4130-a110-19fb0d4ee95e" />
+
+but what we can do is click on 'Raw':
+<img width="2124" height="876" alt="image" src="https://github.com/user-attachments/assets/28fe8752-46ef-4f67-91f8-a15440d918a3" />
+ You can copy this URL:
+<img width="2036" height="766" alt="image" src="https://github.com/user-attachments/assets/fb7b34d6-c19e-4a2f-867b-97fd2820a7ff" />
+ and pasted within this quote:
+<img width="1462" height="970" alt="image" src="https://github.com/user-attachments/assets/8af6c9c7-3af7-47e8-95be-3aede8d5e7b0" />
+
+<img width="2138" height="446" alt="image" src="https://github.com/user-attachments/assets/b8186900-c3b8-4f5d-8d8b-78bf775bcb91" />
+
+Time: 10:01
