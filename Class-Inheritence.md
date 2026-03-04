@@ -92,11 +92,3 @@ So the following two things do the exact same thing:
 https://www.youtube.com/watch?v=BJ-VvGyQxho
 Python Class Variables
 
-# Source: 
-<img width="1484" height="910" alt="image" src="https://github.com/user-attachments/assets/74f6f2e6-d6be-40e4-9675-117370c1a220" />
-
-In this video we will learn Python class inheritence. Inheritance allows use to inherit attributes and methods from the parent class. This is useful because we can create subclasses and get all of the functionality of our parent class and we can overwrite or add completely new functionality without affecting the parent class anyway. So let's go ahead and see an example of this and we'll see why this is useful. So for our object-orented video so far, we've working with this employee class.
-
-Now we will try to be a little more specific and create different types of employees. so for example let's say we want to create developers and managers. Now these would be good candidate for sub-classes because both developers and managers are going to have names, email addresses and a salary. Those are all things our employee class already has. So instead of copying all this code into our developer and manager sub-classes, we can just reuse that code by inheriting from employee. So let's go ahead and create these developer and manager sub-classes.
-
-Time: 1:05
