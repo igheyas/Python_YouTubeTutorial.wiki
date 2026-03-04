@@ -97,11 +97,6 @@ Python Class Variables
 
 In this video we will learn Python class inheritence. Inheritance allows use to inherit attributes and methods from the parent class. This is useful because we can create subclasses and get all of the functionality of our parent class and we can overwrite or add completely new functionality without affecting the parent class anyway. So let's go ahead and see an example of this and we'll see why this is useful. So for our object-orented video so far, we've working with this employee class.
 
-<img width="1744" height="750" alt="image" src="https://github.com/user-attachments/assets/6040da67-0050-47c4-9ec5-d98baab3eb3f" />
-<img width="1112" height="774" alt="image" src="https://github.com/user-attachments/assets/8ed61d9e-7377-4bfb-a6dd-8a5926b853ac" />
-<img width="1134" height="1058" alt="image" src="https://github.com/user-attachments/assets/2bfe6183-b6fc-43c2-91bf-bf11e5aa970b" />
-<img width="1036" height="910" alt="image" src="https://github.com/user-attachments/assets/f1bd881a-8234-46d4-b009-ca50eef6757a" />
-<img width="842" height="810" alt="image" src="https://github.com/user-attachments/assets/4bd463b4-f040-4ce4-836c-f1d4eadc41df" />
-<img width="1046" height="608" alt="image" src="https://github.com/user-attachments/assets/5669a68c-1e73-484b-a3af-cd6204df1af7" />
-<img width="1060" height="668" alt="image" src="https://github.com/user-attachments/assets/64ae4181-d889-44b2-ac80-f38f4e431e9e" />
-<img width="1124" height="364" alt="image" src="https://github.com/user-attachments/assets/167f1d4b-7f05-499d-85fe-f8b5f556d325" />
+Now we will try to be a little more specific and create different types of employees. so for example let's say we want to create developers and managers. Now these would be good candidate for sub-classes because both developers and managers are going to have names, email addresses and a salary. Those are all things our employee class already has. So instead of copying all this code into our developer and manager sub-classes, we can just reuse that code by inheriting from employee. So let's go ahead and create these developer and manager sub-classes.
+
+Time: 1:05
