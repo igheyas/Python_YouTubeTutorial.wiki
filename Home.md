@@ -6,6 +6,7 @@
 
 [Python class variable](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Python-Class-variables)
 
+
 [Scikit Learn](https://github.com/igheyas/Python_YouTubeTutorial/wiki/Scikit-learn)
 
 [Tensorflow Tutorial](https://github.com/igheyas/Python_YouTubeTutorial/wiki/TensorFlow-Comprehensive-Tutorial)
